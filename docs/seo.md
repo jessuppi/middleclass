@@ -47,7 +47,7 @@ The demo's JSON-LD describes this project; it is not automatically applied to si
 
 ### Social Preview Image
 
-The demo uses [`assets/middleclass-social.png`](../assets/middleclass-social.png), a 1200 × 630 PNG, for its Open Graph and Twitter large-image previews. `index.html` references the image at the absolute GitHub Pages URL `https://jessuppi.github.io/middleclass/assets/middleclass-social.png` with `og:image`, dimensions, image type, alternate text, and `twitter:image`. Social previews are a **demo-site feature**, not part of MiddleClass core CSS. Confirm the published image URL resolves before relying on third-party link previews.
+The demo uses [`assets/middleclass-social.png`](../assets/middleclass-social.png), a 1200 × 630 PNG, for its Open Graph and Twitter large-image previews. `index.html` references the image at the absolute GitHub Pages URL `https://jessuppi.github.io/middleclass/assets/middleclass-social.png` with `og:image`, dimensions, image type, alternate text, and `twitter:image`. The same image is referenced by `SoftwareSourceCode.image` in the demo's JSON-LD. Social previews are a **demo-site feature**, not part of MiddleClass core CSS. Confirm the published image URL resolves before relying on third-party link previews.
 
 ### Transparency and Defensive SEO
 
