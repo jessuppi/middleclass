@@ -56,6 +56,10 @@ data without unnecessary identity associations or cross-domain links.
 
 - The software's author and copyright holder reference a local
   Person entity using `#author`.
+- The HTML author meta tag identifies the same author as the JSON-LD.
+- The Installation section identifies MiddleClass as free and open-source
+  software, and the `SoftwareSourceCode` entity sets `isAccessibleForFree`
+  to `true`.
 - No `sameAs` properties or external personal identity URLs are
   included in the structured data.
 - Twitter titles and descriptions match their Open Graph equivalents.
@@ -63,6 +67,10 @@ data without unnecessary identity associations or cross-domain links.
 - Demonstration forms retain native HTML behavior and include
   a disclosure warning visitors that submitted values may appear
   in the page URL.
+- The Documentation section links to the project's public GitHub Issues
+  page for feedback, suggestions, and bug reports.
+- The fictional external link in the overflow regression test uses
+  `rel="nofollow"` while retaining its hyperlink behavior for testing.
 
 These choices prioritize accurate attribution, transparency,
 minimal metadata, and independent project identity rather than
