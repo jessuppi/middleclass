@@ -1,5 +1,5 @@
 /*
- * MiddleClass 0.5.0
+ * MiddleClass 0.5.1
  * A lightweight, classless-first CSS framework for static websites.
  * Copyright (c) 2026 Jesse Nickles
  * Licensed under the MIT License.
@@ -48,10 +48,12 @@
 	--mc-success: #217a3c;
 	--mc-warning: #8a5a00;
 	--mc-danger: #b42318;
-	--mc-chevron-down-font-awesome: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%20144%20448%20288%27%3E%3Cpath%20fill%3D%27black%27%20d%3D%27M201.4%20406.6c12.5%2012.5%2032.8%2012.5%2045.3%200l192-192c12.5-12.5%2012.5-32.8%200-45.3s-32.8-12.5-45.3%200L224%20338.7%2054.6%20169.4c-12.5-12.5-32.8-12.5-45.3%200s-12.5%2032.8%200%2045.3l192%20192z%27%2F%3E%3C%2Fsvg%3E");
 	--mc-chevron-down-font-awesome-dark: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%20144%20448%20288%27%3E%3Cpath%20fill%3D%27%23edf2f7%27%20d%3D%27M201.4%20406.6c12.5%2012.5%2032.8%2012.5%2045.3%200l192-192c12.5-12.5%2012.5-32.8%200-45.3s-32.8-12.5-45.3%200L224%20338.7%2054.6%20169.4c-12.5-12.5-32.8-12.5-45.3%200s-12.5%2032.8%200%2045.3l192%20192z%27%2F%3E%3C%2Fsvg%3E");
-	--mc-chevron-down: var(--mc-chevron-down-font-awesome);
-	--mc-dropdown-chevron: var(--mc-chevron-down);
+}
+
+:root,
+[data-theme="light"] {
+	--mc-chevron-down-font-awesome: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%20144%20448%20288%27%3E%3Cpath%20fill%3D%27black%27%20d%3D%27M201.4%20406.6c12.5%2012.5%2032.8%2012.5%2045.3%200l192-192c12.5-12.5%2012.5-32.8%200-45.3s-32.8-12.5-45.3%200L224%20338.7%2054.6%20169.4c-12.5-12.5-32.8-12.5-45.3%200s-12.5%2032.8%200%2045.3l192%20192z%27%2F%3E%3C%2Fsvg%3E");
 }
 
 [data-theme="light"] {
@@ -109,6 +111,13 @@
 	--mc-warning: #f0bd5a;
 	--mc-danger: #ff8b82;
 	--mc-chevron-down-font-awesome: var(--mc-chevron-down-font-awesome-dark);
+}
+
+:root,
+[data-theme="light"],
+[data-theme="dark"] {
+	--mc-chevron-down: var(--mc-chevron-down-font-awesome);
+	--mc-dropdown-chevron: var(--mc-chevron-down);
 }
 
 /* reset */
