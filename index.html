@@ -357,12 +357,12 @@
 				<p>Native fields and controls share consistent sizing, spacing, borders, focus treatment, and disabled states. Single-select controls use the same bundled Font Awesome down-chevron as dropdown triggers while preserving native select behavior.</p>
 				<p><small>These forms are for demonstration purposes only. Do not enter personal information, as submitted values may appear in the page URL.</small></p>
 
-				<form action="#" method="get">
+				<form action="#" method="get" autocomplete="off">
 					<fieldset>
 						<legend>Text fields</legend>
 
 						<label for="name">Name</label>
-						<input id="name" name="name" type="text" autocomplete="name" placeholder="Your name">
+						<input id="name" name="name" type="text" placeholder="Example name">
 
 						<label for="email">Disabled email</label>
 						<input id="email" name="email" type="email" value="name@example.com" disabled>
@@ -508,7 +508,7 @@
 						<h4>Heading after a disclosure</h4>
 						<p>The heading's top margin creates the separation after the disclosure.</p>
 
-						<form action="#" method="get">
+						<form action="#" method="get" autocomplete="off">
 							<label for="rhythm-email">Email for spacing test</label>
 							<input id="rhythm-email" name="rhythm-email" type="email" placeholder="name@example.com">
 							<button type="button">Example action</button>
