@@ -39,7 +39,7 @@ When changing demo metadata or publishing a framework release, manually check th
 
 - The page title and meta description agree with the Open Graph and Twitter title and description.
 - The canonical URL points to the public demo, and the published social preview image is accessible.
-- JSON-LD is valid, describes the actual project, and identifies the author and copyright holder accurately.
+- JSON-LD is valid and describes the actual project. The software author, copyright holder, website publisher, and footer author link reference the same developer identity; the HTML author meta tag uses the same name.
 - The stylesheet version, demo download label, and structured-data version agree.
 - Documentation, license, and GitHub Issues links work.
 - No unintended indexing restrictions or unnecessary external identity references have been introduced.
