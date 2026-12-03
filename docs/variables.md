@@ -125,16 +125,18 @@ The embedded SVG retains Font Awesome's original path data while cropping the `v
 | `--mc-chevron-down` | Shared framework default used by native single-selects and other down-chevron affordances |
 | `--mc-dropdown-chevron` | Active chevron image used by dropdowns |
 
-The bundled asset feeds the shared default, and dropdowns inherit that shared value:
+The bundled asset feeds the shared default, and dropdowns inherit that shared value. These aliases are resolved on the root and at each explicit theme boundary:
 
 ```css
-:root {
+:root,
+[data-theme="light"],
+[data-theme="dark"] {
 	--mc-chevron-down: var(--mc-chevron-down-font-awesome);
 	--mc-dropdown-chevron: var(--mc-chevron-down);
 }
 ```
 
-A site can replace the shared default globally. Because native selects render it as a background image while dropdowns render it as a mask, custom images should work in both contexts and remain visible in every supported theme:
+A site can replace the shared default on the root. Explicit nested light or dark themes reset the active bundled asset and the shared and dropdown aliases to their theme defaults. To retain a custom chevron within such a theme, override the corresponding variable at that theme boundary or on a more specific component. Because native selects render it as a background image while dropdowns render it as a mask, custom images should work in both contexts and remain visible in every supported theme:
 
 ```css
 :root {
