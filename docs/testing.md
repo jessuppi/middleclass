@@ -20,6 +20,7 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 - Native form controls, labels, single-selects, and multiple-selects
 - `details` disclosures and `.dropdown`, `.dropdown-start`, and `.dropup` combinations
 - Keyboard tab order, visible `:focus-visible`, and closing native dropdowns
+- Confirm the demo's "Skip to main content" link is the first keyboard-focusable element, becomes visible on focus, transfers focus to the main content, and does not affect the normal page layout.
 - Light/dark themes, custom theme overrides, and forced-colors behavior where supported
 
 ### Viewports and Browsers
