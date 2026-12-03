@@ -38,15 +38,35 @@ Currently maintained in `index.html`:
 - A descriptive page title and meta description
 - A canonical URL for the public GitHub Pages demo
 - Open Graph website, site name, title, description, URL, and social preview image metadata
-- A `twitter:card` value of `summary_large_image` with an explicit preview image URL
+- A `twitter:card` value of `summary_large_image` with explicit title, description, preview image URL, and image alternate text
 - A favicon
-- JSON-LD using `SoftwareSourceCode` for MiddleClass and `WebSite` for the demo, with distinct linked identifiers
+- JSON-LD using `SoftwareSourceCode` for MiddleClass, `WebSite` for the demo, and a local `Person` entity for the software's author and copyright holder, with distinct linked identifiers
+- Semantic license attribution through `rel="license"` on the existing MIT License footer link
 
 The demo's JSON-LD describes this project; it is not automatically applied to sites using the stylesheet. Structured data does not guarantee a search-result enhancement. Keep the description, URLs, and software version in the demo metadata accurate when the project changes.
 
 ### Social Preview Image
 
 The demo uses [`assets/middleclass-social.png`](../assets/middleclass-social.png), a 1200 × 630 PNG, for its Open Graph and Twitter large-image previews. `index.html` references the image at the absolute GitHub Pages URL `https://jessuppi.github.io/middleclass/assets/middleclass-social.png` with `og:image`, dimensions, image type, alternate text, and `twitter:image`. Social previews are a **demo-site feature**, not part of MiddleClass core CSS. Confirm the published image URL resolves before relying on third-party link previews.
+
+### Transparency and Defensive SEO
+
+The demo uses accurate, project-specific metadata and structured
+data without unnecessary identity associations or cross-domain links.
+
+- The software's author and copyright holder reference a local
+  Person entity using `#author`.
+- No `sameAs` properties or external personal identity URLs are
+  included in the structured data.
+- Twitter titles and descriptions match their Open Graph equivalents.
+- The existing MIT License footer link uses `rel="license"`.
+- Demonstration forms retain native HTML behavior and include
+  a disclosure warning visitors that submitted values may appear
+  in the page URL.
+
+These choices prioritize accurate attribution, transparency,
+minimal metadata, and independent project identity rather than
+artificial authority signals or speculative ranking benefits.
 
 ## Sitemaps and Robots on GitHub Pages
 
