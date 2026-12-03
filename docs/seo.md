@@ -40,7 +40,7 @@ Currently maintained in `index.html`:
 - Open Graph website, site name, title, description, URL, and social preview image metadata
 - A `twitter:card` value of `summary_large_image` with explicit title, description, preview image URL, and image alternate text
 - A favicon
-- JSON-LD using `SoftwareSourceCode` for MiddleClass, `WebSite` for the demo, and a local `Person` entity for the software's author and copyright holder, with distinct linked identifiers
+- JSON-LD using `SoftwareSourceCode` for MiddleClass, `WebSite` for the demo, and a `Person` entity for the software's author and copyright holder and the demo's publisher, with distinct linked identifiers
 - Semantic license attribution through `rel="license"` on the existing MIT License footer link
 
 The demo's JSON-LD describes this project; it is not automatically applied to sites using the stylesheet. Structured data does not guarantee a search-result enhancement. Keep the description, URLs, and software version in the demo metadata accurate when the project changes.
@@ -54,17 +54,19 @@ The demo uses [`assets/middleclass-social.png`](../assets/middleclass-social.png
 The demo uses accurate, project-specific metadata and structured
 data without unnecessary identity associations or cross-domain links.
 
-- The software's author and copyright holder reference a Person
-  entity using the absolute, project-scoped identifier
-  `https://jessuppi.github.io/middleclass/#author`.
-  This preserves consistent identity across URL variants without
-  introducing cross-domain identity associations.
+- The software's author and copyright holder and the demo's publisher
+  reference the same `Person` entity, using the developer's public GitHub
+  profile (`https://github.com/jessuppi`) as both `@id` and `url`.
+  This identifies the developer consistently across URL variants and
+  provides a relevant, publicly verifiable authorship reference.
 - The HTML author meta tag identifies the same author as the JSON-LD.
 - The Installation section identifies MiddleClass as free and open-source
   software, and the `SoftwareSourceCode` entity sets `isAccessibleForFree`
   to `true`.
-- No `sameAs` properties or external personal identity URLs are
-  included in the structured data.
+- The existing footer author credit links to the same GitHub profile
+  using `rel="author"`.
+- No `sameAs` properties, unrelated personal website URLs, or other
+  external identity references are included in the structured data.
 - Twitter titles and descriptions match their Open Graph equivalents.
 - The existing MIT License footer link uses `rel="license"`.
 - Demonstration forms retain native HTML behavior and include
