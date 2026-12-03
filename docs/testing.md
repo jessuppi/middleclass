@@ -22,6 +22,7 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 - Keyboard tab order, visible `:focus-visible`, and closing native dropdowns
 - Confirm the demo's "Skip to main content" link is the first keyboard-focusable element, becomes visible on focus, transfers focus to the main content, and does not affect the normal page layout.
 - Light/dark themes, custom theme overrides, and forced-colors behavior where supported
+- Native single-select chevron contrast and dropdown icon inheritance in explicit light sections inside dark themes and explicit dark sections inside light themes, under both system color preferences; verify that root-level overrides and explicit theme-boundary overrides work, including the native single-select fallback in forced-colors mode
 
 ### Viewports and Browsers
 
