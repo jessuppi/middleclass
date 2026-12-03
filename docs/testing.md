@@ -38,7 +38,7 @@ See [Browser Support](browser-support.md) for the target policy and [Accessibili
 When changing demo metadata or publishing a framework release, manually check the following against [SEO](seo.md) and [Releases](releases.md):
 
 - The page title and meta description agree with the Open Graph and Twitter title and description.
-- The canonical URL points to the public demo, and the published social preview image is accessible.
+- The canonical URL points to the public demo, and the published social preview image is accessible. Open Graph, Twitter, and `SoftwareSourceCode.image` reference the same image URL.
 - JSON-LD is valid and describes the actual project. The software author, copyright holder, website publisher, and footer author link reference the same developer identity; the HTML author meta tag uses the same name.
 - The stylesheet version, demo download label, and structured-data version agree.
 - Documentation, license, and GitHub Issues links work.
