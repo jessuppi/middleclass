@@ -54,8 +54,11 @@ The demo uses [`assets/middleclass-social.png`](../assets/middleclass-social.png
 The demo uses accurate, project-specific metadata and structured
 data without unnecessary identity associations or cross-domain links.
 
-- The software's author and copyright holder reference a local
-  Person entity using `#author`.
+- The software's author and copyright holder reference a Person
+  entity using the absolute, project-scoped identifier
+  `https://jessuppi.github.io/middleclass/#author`.
+  This preserves consistent identity across URL variants without
+  introducing cross-domain identity associations.
 - The HTML author meta tag identifies the same author as the JSON-LD.
 - The Installation section identifies MiddleClass as free and open-source
   software, and the `SoftwareSourceCode` entity sets `isAccessibleForFree`
