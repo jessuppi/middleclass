@@ -66,6 +66,25 @@
 		}
 	</script>
 	<style>
+		.skip-link {
+			position: absolute;
+			inset-block-start: var(--mc-space-4);
+			inset-inline-start: var(--mc-gutter);
+			z-index: 100;
+			padding: var(--mc-space-2) var(--mc-space-4);
+			background: var(--mc-background);
+			color: var(--mc-accent);
+		}
+
+		.skip-link:not(:focus) {
+			width: 1px;
+			height: 1px;
+			padding: 0;
+			overflow: hidden;
+			clip-path: inset(50%);
+			white-space: nowrap;
+		}
+
 		.brand img {
 			display: block;
 		}
@@ -96,6 +115,7 @@
 	</style>
 </head>
 <body>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
 	<header class="viewport-fold" style="background: var(--mc-surface);">
 		<div class="container">
 			<nav aria-label="Primary navigation">
@@ -138,7 +158,7 @@
 		</section>
 	</header>
 
-	<main>
+	<main id="main-content" tabindex="-1">
 		<div class="container stack">
 			<section id="installation">
 				<h2>Installation</h2>
