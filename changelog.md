@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.1
+
+- fixed chevron inheritance across nested light and dark themes so native single-select controls use the appropriate icon color and dropdowns resolve the shared icon at each theme boundary
+- retained existing chevron customization variables; inherited custom chevrons reset to the theme defaults at explicit theme boundaries unless overridden there
+
 ## 0.5.0
 
 - added the opt-in `.viewport-fold` layout for a header and growing hero that fill at least the stable small viewport height (`100svh`, with a `100vh` fallback), avoiding toolbar-induced resizing on mobile
