@@ -32,6 +32,19 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 
 See [Browser Support](browser-support.md) for the target policy and [Accessibility](accessibility.md) for additional checks. Do not claim a browser was tested if it was not.
 
+### Demo SEO and Transparency
+
+When changing demo metadata or publishing a framework release, manually check the following against [SEO](seo.md) and [Releases](releases.md):
+
+- The page title and meta description agree with the Open Graph and Twitter title and description.
+- The canonical URL points to the public demo, and the published social preview image is accessible.
+- JSON-LD is valid, describes the actual project, and identifies the author and copyright holder accurately.
+- The stylesheet version, demo download label, and structured-data version agree.
+- Documentation, license, and GitHub Issues links work.
+- No unintended indexing restrictions or unnecessary external identity references have been introduced.
+
+Check the published demo where possible; source review alone does not establish that the live deployment passes these checks.
+
 ## Regression Review Workflow
 
 1. Read the relevant docs and identify which public behavior or variable may change.
