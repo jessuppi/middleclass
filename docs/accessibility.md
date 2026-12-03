@@ -86,6 +86,16 @@ Before releasing a framework change or a site built with MiddleClass, check at l
 
 Automated tools can help identify problems, but they do not replace manual keyboard, zoom, and assistive-technology testing.
 
+## Demo Site Accessibility
+
+The demo includes a keyboard-accessible "Skip to main content"
+link that becomes visible when focused and targets the main
+content landmark.
+
+Its styling is specific to the demo and is not part of the
+core CSS framework. Adopting websites should implement their
+own skip links where appropriate.
+
 ## Scope
 
 MiddleClass does not currently claim formal WCAG conformance. The project should continue improving its defaults while keeping the framework small, semantic, and easy for sites to override.
