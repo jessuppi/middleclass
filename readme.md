@@ -59,7 +59,7 @@ Pages can use semantic HTML alone or add MiddleClass's limited public classes fo
 </html>
 ```
 
-Standard `header`-`main`-`footer` documents use a full-height vertical layout automatically. The main element fills unused space on short pages so the footer reaches the bottom of the viewport, while longer pages continue growing and scrolling normally.
+Standard `header`-`main`-`footer` documents use a full-height vertical layout automatically. The main element fills unused space on short pages so the footer reaches the bottom of the current viewport, adapting to mobile browser toolbars through `100dvh` with a `100vh` fallback. Longer pages continue growing and scrolling normally. For a stable header-plus-hero layout, use the optional `.viewport-fold` class instead.
 
 ## Documentation
 
