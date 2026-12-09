@@ -32,6 +32,8 @@ Read [Spacing](spacing.md), [Sizing and units](sizing.md), and [Classes](classes
 
 The built-in full-height page behavior assumes the common `header`–`main`–`footer` structure as direct body children. Additional wrappers, custom body rules, or a different application shell can alter it. Either use the conventional markup or override the document layout deliberately in the site's own stylesheet.
 
+The default `body` minimum is `100dvh` with a `100vh` fallback. Short pages should place the footer at the bottom of the current viewport after mobile browser toolbars settle; longer pages scroll normally. If a gap or unnecessary scrolling persists, check for custom fixed heights, viewport-height overrides, or changes to the flex layout. Use `.viewport-fold` for a stable header-plus-hero layout rather than applying a fixed height to the document. See [Sizing and units](sizing.md) for the distinction between dynamic and small viewport units.
+
 ## Dropdown or Select Looks Wrong
 
 - A supported dropdown is native `<details class="dropdown">` containing a direct `<summary>` followed by a direct `<ul>` of links. Different nesting can prevent the expected appearance.
