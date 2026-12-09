@@ -151,26 +151,18 @@ Traditional `vh` remains valid when its browser behavior is acceptable. Prefer `
 
 ## Viewport Height Default
 
-MiddleClass uses a stable small-viewport minimum for its classless document layout:
+MiddleClass uses a dynamic viewport minimum for its classless document layout:
 
 ```css
 body {
 	min-height: 100vh;
-	min-height: 100svh;
-}
-```
-
-The property is a minimum rather than a fixed height. Short documents fill at least the small viewport, while longer documents remain free to grow and scroll normally. This avoids the content constraints that can result from `height: 100vh`.
-
-The `100vh` declaration is a fallback for browsers without `svh` support. The `100svh` minimum matches the viewport with mobile browser toolbars expanded, preventing unnecessary overflow on short pages while remaining stable when toolbars retract. The trade-off is that the footer may sit above the bottom of the visible viewport when those controls are hidden. A site that specifically needs its minimum height to track changing mobile browser controls can override the framework after loading it:
-
-```css
-body {
 	min-height: 100dvh;
 }
 ```
 
-That override may cause the available page height to change as browser controls expand or collapse, so it should be adopted when that dynamic behavior is intentional rather than as a mechanical replacement.
+The property is a minimum rather than a fixed height. Short documents fill at least the dynamic viewport, while longer documents remain free to grow and scroll normally. This avoids the content constraints that can result from `height: 100vh`.
+
+The `100vh` declaration is a fallback for browsers without `dvh` support. The `100dvh` minimum follows the viewport as mobile browser toolbars expand or retract, keeping the footer at the bottom on short pages. Dynamic viewport changes can resize short pages; browsers may update the units in steps rather than continuously during toolbar transitions. Longer documents whose content exceeds the minimum continue scrolling naturally. A site that intentionally prefers a stable document minimum can override it with `100svh`, accepting that a short page may leave space below its footer when toolbars retract.
 
 ## Stable Viewport Folds
 
@@ -191,7 +183,7 @@ For a header-plus-hero layout intended to occupy the initial visible screen with
 
 `svh` is the **small viewport height**, based on the viewport when browser interfaces are expanded. It stays stable as mobile browser toolbars retract, unlike `dvh`, which follows the changing visible viewport and can move content below a dynamically sized hero. `lvh` represents the large viewport with retractable browser interfaces hidden. The preceding `100vh` declaration is a fallback for browsers without `svh` support.
 
-The fold uses a minimum height rather than a fixed height so tall content can extend it. Its last direct child receives the extra space, while preceding children such as navigation keep their natural height. This does not replace the separate `body` minimum-height default, and pages that genuinely need to follow toolbar changes may still choose `dvh` explicitly.
+The fold uses a minimum height rather than a fixed height so tall content can extend it. Its last direct child receives the extra space, while preceding children such as navigation keep their natural height. This is separate from the default `body` minimum of `100dvh`: the document follows the changing viewport for footer placement, while the fold remains stable for predictable hero sizing.
 
 ## Breakpoints
 
