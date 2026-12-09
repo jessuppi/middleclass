@@ -69,6 +69,13 @@ The navigation keeps its natural height, and the final direct child fills the re
 
 Use this stable layout when a full initial screen is more important than expanding as the browser's interface hides during scrolling. Unlike `100dvh`, `100svh` does not respond to those browser toolbar changes.
 
+When integrating a viewport fold into a site:
+
+- Keep the hero as the last direct child of the fold. Let the preceding navigation or header retain its natural height rather than subtracting a fixed header height from the viewport or assigning a separate viewport height to the hero.
+- Allow the fold to extend beyond one screen when content wraps or grows on short screens, at increased text sizes, or under browser zoom. Avoid fixed or maximum heights that clip content or introduce unnecessary internal scrolling.
+- Set hero alignment, padding, and other presentation in the site's own stylesheet.
+- A sticky header nested inside the fold is constrained by its containing block and may stop sticking when the fold scrolls out of view. If navigation must remain sticky throughout the document, design the surrounding page layout accordingly.
+
 ### `.stack`
 
 Arranges direct children vertically with consistent spacing.
