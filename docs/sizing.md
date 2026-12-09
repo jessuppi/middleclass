@@ -151,17 +151,18 @@ Traditional `vh` remains valid when its browser behavior is acceptable. Prefer `
 
 ## Viewport Height Default
 
-MiddleClass uses a traditional viewport-height minimum for its classless document layout:
+MiddleClass uses a stable small-viewport minimum for its classless document layout:
 
 ```css
 body {
 	min-height: 100vh;
+	min-height: 100svh;
 }
 ```
 
-The property is a minimum rather than a fixed height. Short documents fill at least one viewport, while longer documents remain free to grow and scroll normally. This avoids the content constraints that can result from `height: 100vh`.
+The property is a minimum rather than a fixed height. Short documents fill at least the small viewport, while longer documents remain free to grow and scroll normally. This avoids the content constraints that can result from `height: 100vh`.
 
-The `100vh` choice favors a stable, broadly understood baseline for ordinary static pages. A site that specifically needs its minimum height to track changing mobile browser controls can override the framework after loading it:
+The `100vh` declaration is a fallback for browsers without `svh` support. The `100svh` minimum matches the viewport with mobile browser toolbars expanded, preventing unnecessary overflow on short pages while remaining stable when toolbars retract. The trade-off is that the footer may sit above the bottom of the visible viewport when those controls are hidden. A site that specifically needs its minimum height to track changing mobile browser controls can override the framework after loading it:
 
 ```css
 body {
