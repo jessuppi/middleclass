@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.2
+
+- changed the default document body minimum height to `100svh` with a `100vh` fallback, matching `.viewport-fold` and avoiding unnecessary overflow on short pages with expanded mobile browser toolbars
+- retained natural scrolling for longer documents and stable sizing as toolbars retract; on short pages the footer may sit above the bottom of the expanded visible viewport
+
 ## 0.5.1
 
 - fixed chevron inheritance across nested light and dark themes so native single-select controls use the appropriate icon color and dropdowns resolve the shared icon at each theme boundary
