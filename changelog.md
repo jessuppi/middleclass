@@ -2,8 +2,8 @@
 
 ## 0.5.2
 
-- changed the default document body minimum height to `100svh` with a `100vh` fallback, matching `.viewport-fold` and avoiding unnecessary overflow on short pages with expanded mobile browser toolbars
-- retained natural scrolling for longer documents and stable sizing as toolbars retract; on short pages the footer may sit above the bottom of the expanded visible viewport
+- changed the default document body minimum height to `100dvh` with a `100vh` fallback so short pages adapt to mobile browser toolbar changes and keep the footer at the bottom of the dynamic viewport
+- retained natural scrolling for longer documents and the stable `100svh` minimum for `.viewport-fold`
 
 ## 0.5.1
 
