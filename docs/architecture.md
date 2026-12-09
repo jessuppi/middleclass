@@ -41,6 +41,7 @@ The document body is a full-height vertical flex container, and the main content
 body {
 	display: flex;
 	min-height: 100vh;
+	min-height: 100svh;
 	flex-direction: column;
 }
 
@@ -49,7 +50,7 @@ main {
 }
 ```
 
-This keeps the footer at the bottom of short pages while allowing longer documents to grow and scroll normally. The footer remains in ordinary document flow; it is not fixed to the viewport and does not cover page content.
+This keeps the footer at the bottom of the small viewport on short pages while allowing longer documents to grow and scroll normally. The `100vh` fallback supports older browsers; `100svh` avoids resizing the document minimum as mobile browser toolbars expand or retract. When toolbars retract, the footer of a short page may sit above the bottom of the visible viewport. The footer remains in ordinary document flow; it is not fixed to the viewport and does not cover page content.
 
 These defaults assume the common pattern where `header`, `main`, and `footer` are direct body children. Sites with specialized application shells or different document structures can override the body or main layout in a stylesheet loaded after `middleclass.css`.
 
