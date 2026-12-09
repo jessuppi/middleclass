@@ -1,5 +1,5 @@
 /*
- * MiddleClass 0.5.1
+ * MiddleClass 0.5.2
  * A lightweight, classless-first CSS framework for static websites.
  * Copyright (c) 2026 Jesse Nickles
  * Licensed under the MIT License.
@@ -170,6 +170,7 @@ textarea {
 body {
 	display: flex;
 	min-height: 100vh;
+	min-height: 100svh;
 	flex-direction: column;
 	background: var(--mc-background);
 	color: var(--mc-text);
