@@ -27,6 +27,7 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 ### Viewports and Browsers
 
 - A narrow viewport around 320px, common phone widths, and desktop widths
+- A short standard document on mobile with browser toolbars expanded and retracted: confirm the footer reaches the bottom of the small viewport without unnecessary scrolling, the document minimum stays stable as toolbars change, and a gap below the footer with retracted toolbars is acceptable. Test a longer document and landscape orientation to confirm natural scrolling without clipping.
 - `.viewport-fold` on mobile with browser toolbars expanding and collapsing during scrolling: confirm the fold stays stable, preceding header content keeps its natural height, the last direct child fills remaining space, and tall content can extend the fold without clipping
 - Browser zoom at 200% and increased default text size
 - Current stable Chrome, Edge, Firefox, and Safari as practical
