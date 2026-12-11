@@ -55,6 +55,7 @@ Layout classes control internal arrangement and remain externally marginless by 
 - `.columns` controls the row and column gaps among its grid items
 - `.container` and `.reading-width` control width rather than vertical spacing
 - `.push-end` controls inline alignment rather than vertical spacing
+- `.header-bar` uses `--mc-space-3` gaps between header items and navigation links, with `--mc-space-4` block padding; it does not add an outside block margin
 
 Direct children of `.stack`, including headings and notices, have their block margins normalized to zero so the stack's `gap` remains the sole spacing source. Heading top margins therefore affect ordinary document flow but do not compound a gap-based layout.
 
