@@ -59,7 +59,7 @@ Pages can use semantic HTML alone or add MiddleClass's limited public classes fo
 </html>
 ```
 
-The optional `.header-bar` layout arranges branding, navigation and an optional native search form using intrinsic wrapping rather than a header breakpoint. Combine it with `.container` for a constrained header; use the existing `.dropdown` for compact navigation when appropriate.
+The optional `.header-bar` layout arranges branding, navigation and an optional native search form using intrinsic wrapping rather than a header breakpoint. Combine it with `.container` for a constrained header. Use the optional `.nav-expanded` and `.nav-compact` classes to switch between visible navigation links and a native `.dropdown` at the shared `72rem` breakpoint. See [Navigation](docs/navigation.md#responsive-navigation) for the complete pattern.
 
 Standard `header`-`main`-`footer` documents use a full-height vertical layout automatically. The main element fills unused space on short pages so the footer reaches the bottom of the current viewport, adapting to mobile browser toolbars through `100dvh` with a `100vh` fallback. Longer pages continue growing and scrolling normally. For a stable header-plus-hero layout, use the optional `.viewport-fold` class instead.
 
@@ -72,7 +72,7 @@ The [demo site](https://jessuppi.github.io/middleclass/) is the quickest way to 
 | [Scope](docs/scope.md) | Defines the framework's intended purpose and development goals, together with explicit boundaries around tooling, JavaScript, utility generation, fonts, icons, routing, and other application concerns. |
 | [Architecture](docs/architecture.md) | Explains the classless-first model, built-in document layout, why the limited class layer exists, class admission rules, selector strategy, stylesheet organization, public API boundaries, browser expectations, and criteria for evaluating new features. |
 | [Classes](docs/classes.md) | Serves as the canonical reference for every supported public class, including its purpose, expected markup, compatible variants, local variables, behavior, limitations, and usage examples. |
-| [Navigation](docs/navigation.md) | Explains native disclosure navigation, CSS-only dropdown behavior, and when additional site-specific enhancements are appropriate. |
+| [Navigation](docs/navigation.md) | Explains responsive navigation, the shared breakpoint, native disclosures, and CSS-only dropdown behavior. |
 | [Customization](docs/customization.md) | Provides a practical guide to loading site styles, overriding global or scoped variables, changing typography, widths, spacing, colors, themes, component presentation, and testing the result. |
 | [CSS variables](docs/variables.md) | Lists the documented customization variables, default values, expected value types, theme-aware color overrides, component-level variables, inheritance behavior, and guidance for extending the variable API. |
 | [Spacing](docs/spacing.md) | Defines the vertical rhythm model, which elements own external spacing, how layout classes control internal gaps, how padded components trim their edges, and where intentional exceptions apply. |
