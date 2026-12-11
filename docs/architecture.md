@@ -99,6 +99,8 @@ MiddleClass should avoid utility classes such as `.mt-4`, `.flex`, `.rounded`, o
 
 Prefer intrinsic sizing and natural wrapping over viewport-based layout switches. The optional `.header-bar` standardizes common header arrangement without deciding which destinations a site exposes. The opt-in `.nav-expanded` and `.nav-compact` classes provide a shared navigation presentation switch at `72rem` without changing intrinsic layout or unmarked navigation items.
 
+Prefer purpose-specific responsive behavior over general-purpose visibility utilities. A breakpoint suitable for navigation is not necessarily appropriate for other content or components. Avoid generic mobile-only and desktop-only classes unless recurring requirements justify their inclusion.
+
 Page-specific names such as `.homepage-box` or `.pricing-blue-column` belong in the site's own stylesheet, not the framework.
 
 ## Current Class Layers
