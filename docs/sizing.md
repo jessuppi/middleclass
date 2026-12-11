@@ -187,7 +187,7 @@ The fold uses a minimum height rather than a fixed height so tall content can ex
 
 ## Breakpoints
 
-Prefer intrinsic sizing, wrapping and flexible layouts before introducing a breakpoint. The `.header-bar` layout has no viewport threshold; its contents wrap as available space changes. Prefer existing documented framework thresholds where appropriate, and introduce a site-specific breakpoint only when the intended behavior cannot be achieved through intrinsic layout.
+Prefer intrinsic sizing, wrapping and flexible layouts before introducing a breakpoint. The `.header-bar` layout has no viewport threshold; its contents wrap as available space changes. The opt-in `.nav-expanded` and `.nav-compact` classes switch navigation presentation at `72rem` (1152px at the usual 16px initial font size). Use this shared threshold for expanded and compact navigation rather than introducing a different breakpoint on each site. Introduce a site-specific exception only when intrinsic layout and the shared threshold cannot accommodate a particular design.
 
 MiddleClass uses `rem` for media-query breakpoints:
 
