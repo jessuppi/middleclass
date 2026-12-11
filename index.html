@@ -39,7 +39,7 @@
 		      "image": "https://jessuppi.github.io/middleclass/assets/middleclass-social.png",
 		      "license": "https://github.com/jessuppi/middleclass/blob/master/license",
 		      "isAccessibleForFree": true,
-		      "version": "0.5.2",
+		      "version": "0.6.0",
 		      "author": {
 		        "@id": "https://github.com/jessuppi"
 		      },
@@ -90,10 +90,6 @@
 			white-space: nowrap;
 		}
 
-		.brand img {
-			display: block;
-		}
-
 		.github-icon,
 		.download-icon {
 			width: 1em;
@@ -122,11 +118,11 @@
 <body>
 	<a class="skip-link" href="#main-content">Skip to main content</a>
 	<header class="viewport-fold" style="background: var(--mc-surface);">
-		<div class="container">
+		<div class="container header-bar">
+			<a class="brand" href="./"><img src="assets/middleclass-logo.svg" alt="MiddleClass" width="120" height="44"></a>
 			<nav aria-label="Primary navigation">
 				<ul>
-					<li><a class="brand" href="./"><img src="assets/middleclass-logo.svg" alt="MiddleClass" width="120" height="44"></a></li>
-					<li class="push-end">
+					<li>
 						<details class="dropdown">
 							<summary>Table of Contents</summary>
 							<ul>
@@ -154,7 +150,7 @@
 					<p class="cluster">
 						<a class="button" href="middleclass.css" download>
 							<span class="download-icon" aria-hidden="true"></span>
-							Download 0.5.2
+							Download 0.6.0
 						</a>
 						<a class="button secondary outline" href="https://github.com/jessuppi/middleclass">
 							<span class="github-icon" aria-hidden="true"></span>
@@ -274,6 +270,23 @@
 							<a class="push-end" href="#documentation">End</a>
 						</div>
 					</article>
+				</div>
+
+				<h3>Responsive header bar</h3>
+				<p>The <code>.header-bar</code> wraps its contents at their natural sizes without a header breakpoint. The page header uses a native dropdown; this example uses visible links and an optional search form. Resize the viewport to see how the items adapt.</p>
+				<div class="header-bar" style="background: var(--mc-surface);">
+					<a class="brand" href="#installation">Example</a>
+					<form role="search" aria-label="Repository search" action="https://github.com/jessuppi/middleclass/search" method="get">
+						<input type="search" name="q" aria-label="Search repository" placeholder="Search repository" required>
+						<button type="submit">Search</button>
+					</form>
+					<nav aria-label="Example navigation">
+						<ul>
+							<li><a href="#typography">Typography</a></li>
+							<li><a href="#components">Components</a></li>
+							<li><a class="button" href="middleclass.css" download>Download</a></li>
+						</ul>
+					</nav>
 				</div>
 
 				<h3>Stable viewport fold</h3>
