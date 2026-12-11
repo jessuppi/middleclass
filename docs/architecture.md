@@ -265,6 +265,8 @@ Before adding an element style, class, variable, or component, ask:
 5. Does it preserve accessibility and predictable overrides?
 6. Is the long-term API cost justified by its usefulness?
 
+Recurring layout and presentation needs across adopting websites should inform framework improvements when a small, broadly useful default or public class can replace duplicated site-specific CSS. Prefer existing design tokens, intrinsic sizing and native browser behavior before adding new configuration options or breakpoint rules. Keep isolated requirements local rather than generalizing them into the framework.
+
 When the answer is uncertain, leaving the feature out is usually safer. Sites can add local CSS more easily than the framework can remove an unnecessary public API later.
 
 ## Out of Scope
