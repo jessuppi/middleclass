@@ -34,6 +34,15 @@ The built-in full-height page behavior assumes the common `header`–`main`–`f
 
 The default `body` minimum is `100dvh` with a `100vh` fallback. Short pages should place the footer at the bottom of the current viewport after mobile browser toolbars settle; longer pages scroll normally. If a gap or unnecessary scrolling persists, check for custom fixed heights, viewport-height overrides, or changes to the flex layout. Use `.viewport-fold` for a stable header-plus-hero layout rather than applying a fixed height to the document. See [Sizing and units](sizing.md) for the distinction between dynamic and small viewport units.
 
+## Responsive Navigation Does Not Switch Correctly
+
+- Confirm that the loaded stylesheet supports `.nav-expanded` and `.nav-compact` (introduced in 0.7.0).
+- Apply these classes to direct list items of `nav > ul`. Expanded items appear at `72rem` and wider; compact items appear below `72rem`. Unmarked items are unaffected.
+- Inspect computed `display` values, selector specificity, and local media queries. Remove obsolete site-specific visibility rules when adopting the shared pattern, unless a local exception is genuinely required.
+- Check both presentations at different viewport widths, browser zoom levels, and default font sizes. Keep their navigation destinations synchronized and allow the header to wrap naturally.
+
+See [Navigation](navigation.md#responsive-navigation) and [Sizing and units](sizing.md#breakpoints).
+
 ## Dropdown or Select Looks Wrong
 
 - A supported dropdown is native `<details class="dropdown">` containing a direct `<summary>` followed by a direct `<ul>` of links. Different nesting can prevent the expected appearance.
