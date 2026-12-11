@@ -36,6 +36,8 @@ Classes such as `.success`, `.warning`, and `.danger` change presentation only. 
 
 The optional `.header-bar` layout uses intrinsic wrapping without changing document order or hiding destinations. Use meaningful landmark labels and labeled native search controls. Keep the header's height flexible so increased text size, longer labels and zoom can extend it without clipping. Check that keyboard focus follows the visual reading order.
 
+The opt-in `.nav-expanded` and `.nav-compact` classes hide the inactive navigation items with `display: none`. Use equivalent destinations, labels, ordering and current-page attributes in both presentations. Check keyboard traversal and screen-reader access at widths on either side of `72rem`, and when zoom or resizing changes the active presentation. CSS does not transfer focus or reset an open disclosure when the presentation switches. Keep navigation landmarks and ordinary link semantics intact.
+
 ## Details and Dropdowns
 
 Unclassed `details` elements remain block-style disclosures for expandable content. MiddleClass also supports `details.dropdown` when the same native disclosure behavior should present a direct `ul` as an overlaid link menu without shifting nearby layout.
