@@ -9,6 +9,8 @@ These instructions apply to the entire MiddleClass repository. Consult the exist
 - `index.html` is the GitHub Pages demo and manual regression fixture, not part of the CSS API.
 - Keep demo-only markup, metadata, SEO, imagery, and site-specific presentation separate from the core framework.
 - Prefer native HTML, a small intentional public class API, accessible defaults, low selector specificity, and straightforward customization.
+- Let recurring requirements across adopting static websites guide broadly useful framework improvements; do not generalize isolated site-specific needs.
+- Prefer intrinsic sizing, natural wrapping, modern CSS and existing design tokens. Avoid unnecessary custom breakpoints, configurable breakpoint systems, utility-class proliferation and overengineered responsive behavior.
 
 ## Documentation
 
