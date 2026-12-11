@@ -5,7 +5,6 @@
 - added the opt-in `.header-bar` layout for intrinsic wrapping of branding, navigation and optional search forms, using shared gutters, spacing, alignment and minimum control heights without a header breakpoint
 - supported full-width and constrained header bars without changing ordinary navigation defaults or automatically switching between desktop and mobile menus
 - improved native dropdowns with viewport-bounded scrollable panels, narrower-screen sizing, wrapping labels, vertically centered 2.75rem link targets and inset focus outlines
-- preserved normal `.button` styling inside dropdown panels
 
 ## 0.5.2
 
