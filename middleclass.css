@@ -1,5 +1,5 @@
 /*
- * MiddleClass 0.6.0
+ * MiddleClass 0.7.0
  * A lightweight, classless-first CSS framework for static websites.
  * Copyright (c) 2026 Jesse Nickles
  * Licensed under the MIT License.
@@ -484,6 +484,10 @@ nav > ul > li {
 
 nav a {
 	font-weight: 600;
+}
+
+nav > ul > .nav-expanded {
+	display: none;
 }
 
 /* content elements */
@@ -1017,5 +1021,15 @@ details.dropdown > summary + ul a:focus-visible {
 	.cluster > input[type="reset"],
 	.cluster > input[type="submit"] {
 		flex: 1 1 12rem;
+	}
+}
+
+@media (min-width: 72rem) {
+	nav > ul > .nav-expanded {
+		display: list-item;
+	}
+
+	nav > ul > .nav-compact {
+		display: none;
 	}
 }
