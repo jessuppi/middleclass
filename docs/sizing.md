@@ -187,6 +187,8 @@ The fold uses a minimum height rather than a fixed height so tall content can ex
 
 ## Breakpoints
 
+Prefer intrinsic sizing, wrapping and flexible layouts before introducing a breakpoint. The `.header-bar` layout has no viewport threshold; its contents wrap as available space changes. Prefer existing documented framework thresholds where appropriate, and introduce a site-specific breakpoint only when the intended behavior cannot be achieved through intrinsic layout.
+
 MiddleClass uses `rem` for media-query breakpoints:
 
 ```css
