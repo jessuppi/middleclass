@@ -9,7 +9,8 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 ### Document and Layout
 
 - Standard `header`–`main`–`footer` flow, including the footer on short pages
-- `.container`, `.reading-width`, `.viewport-fold`, `.stack`, `.cluster`, `.columns`, and `.push-end`
+- `.container`, `.reading-width`, `.viewport-fold`, `.stack`, `.cluster`, `.columns`, `.push-end`, and `.header-bar`
+- Full-width and constrained `.header-bar` layouts with text brands, image logos, visible navigation links, native dropdowns and optional search forms; resize continuously and check natural wrapping, DOM order, logical alignment and absence of page-wide overflow
 - Vertical rhythm between paragraphs, headings, lists, tables, and figures
 - Padded edges for cards, notices, blockquotes, fieldsets, and disclosures
 - Long URLs, code samples, narrow tables, and nested content without page-wide overflow
@@ -20,6 +21,7 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 - Native form controls, labels, single-selects, and multiple-selects
 - `details` disclosures and `.dropdown`, `.dropdown-start`, and `.dropup` combinations
 - Keyboard tab order, visible `:focus-visible`, and closing native dropdowns
+- Long dropdown lists in short landscape viewports, at zoom, and near viewport edges; check panel scrolling, link reachability, inset focus outlines, long labels and ordinary versus `.button` link styling
 - Confirm the demo's "Skip to main content" link is the first keyboard-focusable element, becomes visible on focus, transfers focus to the main content, and does not affect the normal page layout.
 - Light/dark themes, custom theme overrides, and forced-colors behavior where supported
 - Native single-select chevron contrast and dropdown icon inheritance in explicit light sections inside dark themes and explicit dark sections inside light themes, under both system color preferences; verify that root-level overrides and explicit theme-boundary overrides work, including the native single-select fallback in forced-colors mode
