@@ -29,10 +29,10 @@ Pages can use semantic HTML alone or add MiddleClass's limited public classes fo
 </head>
 <body>
 	<header>
-		<div class="container">
+		<div class="container header-bar">
+			<a class="brand" href="/">Example</a>
 			<nav aria-label="Primary navigation">
 				<ul>
-					<li><a class="brand" href="/">Example</a></li>
 					<li><a href="/about/">About</a></li>
 				</ul>
 			</nav>
@@ -58,6 +58,8 @@ Pages can use semantic HTML alone or add MiddleClass's limited public classes fo
 </body>
 </html>
 ```
+
+The optional `.header-bar` layout arranges branding, navigation and an optional native search form using intrinsic wrapping rather than a header breakpoint. Combine it with `.container` for a constrained header; use the existing `.dropdown` for compact navigation when appropriate.
 
 Standard `header`-`main`-`footer` documents use a full-height vertical layout automatically. The main element fills unused space on short pages so the footer reaches the bottom of the current viewport, adapting to mobile browser toolbars through `100dvh` with a `100vh` fallback. Longer pages continue growing and scrolling normally. For a stable header-plus-hero layout, use the optional `.viewport-fold` class instead.
 
