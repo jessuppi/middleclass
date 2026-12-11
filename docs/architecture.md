@@ -97,7 +97,7 @@ A class should not be added merely because one declaration is convenient to reus
 
 MiddleClass should avoid utility classes such as `.mt-4`, `.flex`, `.rounded`, or `.text-center`. Those classes expose individual declarations and encourage large class lists rather than readable semantic markup.
 
-Prefer intrinsic sizing and natural wrapping over viewport-based layout switches. The optional `.header-bar` standardizes common header arrangement without deciding which destinations a site exposes or when it must change its navigation presentation.
+Prefer intrinsic sizing and natural wrapping over viewport-based layout switches. The optional `.header-bar` standardizes common header arrangement without deciding which destinations a site exposes. The opt-in `.nav-expanded` and `.nav-compact` classes provide a shared navigation presentation switch at `72rem` without changing intrinsic layout or unmarked navigation items.
 
 Page-specific names such as `.homepage-box` or `.pricing-blue-column` belong in the site's own stylesheet, not the framework.
 
@@ -140,6 +140,8 @@ The current public class API has four narrow roles. Additional roles should emer
 - `.table-wrap`
 - `.muted`
 - `.screen-reader-text`
+- `.nav-expanded`
+- `.nav-compact`
 
 These classes are optional. Semantic element defaults remain the foundation of the framework. See [Classes](classes.md) for the canonical usage reference.
 
