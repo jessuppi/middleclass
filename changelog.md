@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0
+
+- added the opt-in `.nav-expanded` and `.nav-compact` navigation classes to switch between visible links and a compact native dropdown at a shared `72rem` viewport breakpoint
+
 ## 0.6.0
 
 - added the opt-in `.header-bar` layout for intrinsic wrapping of branding, navigation and optional search forms, using shared gutters, spacing, alignment and minimum control heights without a header breakpoint
