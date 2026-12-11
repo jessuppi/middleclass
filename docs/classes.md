@@ -8,7 +8,7 @@ This file is the canonical reference for every supported public class. Class nam
 
 MiddleClass intentionally keeps its public class API small:
 
-- Layout: `.container`, `.reading-width`, `.viewport-fold`, `.stack`, `.cluster`, `.columns`, and `.push-end`
+- Layout: `.container`, `.reading-width`, `.viewport-fold`, `.stack`, `.cluster`, `.columns`, `.push-end`, and `.header-bar`
 - Typography: `.brand` and `.eyebrow`
 - Buttons and variants: `.button`, `.secondary`, and `.outline`
 - Content components: `.card`, `.notice`, `.success`, `.warning`, `.danger`, `.dropdown`, `.dropdown-start`, and `.dropup`
@@ -150,6 +150,30 @@ Moves one item to the inline end of a horizontal flex layout when free space is 
 ```
 
 The inline end is the right side in left-to-right documents and the left side in right-to-left documents. The class has no useful pushing effect unless the parent is a horizontal flex container.
+
+### `.header-bar`
+
+Arranges a site header's brand, optional search form and primary navigation in a wrapping row.
+
+```html
+<header>
+	<div class="header-bar">
+		<a class="brand" href="/">Example</a>
+		<nav aria-label="Primary navigation">
+			<ul>
+				<li><a href="/about/">About</a></li>
+				<li><a href="/contact/">Contact</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+```
+
+The bar is full width within `--mc-gutter` by default. Combine it with `.container` for a constrained header. It uses `--mc-space-3` gaps and `--mc-space-4` block padding, keeps controls vertically centered, and aligns navigation toward the logical inline end. Direct children and navigation links may wrap as space becomes limited. Brand links and direct navigation links have a minimum height of `2.75rem`.
+
+A direct `form[role="search"]` with a labeled search input and submit button can share available space and wrap when needed. Sites supply the search destination and logo dimensions.
+
+Use ordinary links, a native `.dropdown`, or a combination. The class does not switch between desktop and mobile navigation, hide links, or impose a breakpoint. Colors, sticky positioning and hero overlays remain site-specific.
 
 ## Typography
 
@@ -300,6 +324,8 @@ The trigger uses a bundled Font Awesome chevron by default. A site can replace i
 ```
 
 MiddleClass owns the chevron's size, color, alignment, direction, and rotation. See [CSS variables](variables.md) for the complete override guidance.
+
+The panel scrolls when its content exceeds half the viewport height (with a 3rem floor and a dynamic viewport-height enhancement). Links have a minimum height of `2.75rem`, inset focus outlines and normal button styling when `.button` is used. The height limit does not measure the panel's available placement space.
 
 The links remain ordinary links. Do not add application-style `menu` or `menuitem` roles. When open, a pointer click outside the panel closes the disclosure through an invisible viewport layer owned by the native `<summary>`; no JavaScript is required.
 
