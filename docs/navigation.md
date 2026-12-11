@@ -22,11 +22,42 @@ Use the optional [`.header-bar`](classes.md#header-bar) class for a brand, prima
 
 Prefer content-driven wrapping and intrinsic sizing over viewport breakpoints. Keep the DOM order meaningful, let the header grow naturally, and avoid fixed heights or hero clearance based on assumed header dimensions.
 
-For compact navigation, use the existing native dropdown at all widths, or combine a few visible links with grouped dropdowns. These patterns need neither duplicated links nor a breakpoint. A layout class cannot reliably detect whether a complete navigation list fits and replace it with a disclosure using CSS alone.
-
-If a site genuinely needs a different navigation presentation at a particular width, prefer an existing documented framework threshold where suitable. Use a local threshold only when justified by the actual content, and test it with larger text and translated labels. MiddleClass does not define a universal desktop/mobile menu threshold or a configurable breakpoint system.
+Plain links, permanent native dropdowns and combinations of the two remain available without a breakpoint. CSS cannot reliably detect whether a complete navigation list fits and automatically replace it with a disclosure. For sites that want visible links on wider screens and a compact dropdown on smaller screens, use the following opt-in pattern.
 
 Brand artwork, colors, sticky positioning, search destinations and hero presentation remain site responsibilities.
+
+## Responsive Navigation
+
+Apply `.nav-expanded` to the direct list items that should be visible at `72rem` and wider (normally 1152 CSS pixels), and `.nav-compact` to the corresponding item containing a native dropdown below that threshold.
+
+```html
+<header>
+	<div class="header-bar">
+		<a class="brand" href="/">Example</a>
+		<nav aria-label="Primary navigation">
+			<ul>
+				<li class="nav-expanded"><a href="/about/">About</a></li>
+				<li class="nav-expanded"><a href="/contact/">Contact</a></li>
+				<li class="nav-compact">
+					<details class="dropdown">
+						<summary>Menu</summary>
+						<ul>
+							<li><a href="/about/">About</a></li>
+							<li><a href="/contact/">Contact</a></li>
+						</ul>
+					</details>
+				</li>
+			</ul>
+		</nav>
+	</div>
+</header>
+```
+
+The classes apply only to direct children of `nav > ul`; unmarked items retain their normal behavior. The inactive presentation uses `display: none`, removing it from keyboard traversal and the accessibility tree. Keep destinations, labels, order and relevant current-page attributes synchronized between presentations. Where templates generate the navigation, prefer one shared source of link data.
+
+Use the shared threshold rather than calculating a different breakpoint for each site. Intrinsic header wrapping still accommodates longer content. A local exception may be justified if a particular header cannot remain usable at the shared threshold, but should not be the default. There is no configurable breakpoint system.
+
+Test both presentations, keyboard focus during resizing, larger text and translated labels. A native disclosure retains its open state when hidden and shown again; CSS alone does not reset it or transfer keyboard focus between presentations. With CSS unavailable, both sets of links may appear, but the native disclosure and ordinary links remain usable.
 
 ## Details Navigation
 
