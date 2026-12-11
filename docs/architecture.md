@@ -97,6 +97,8 @@ A class should not be added merely because one declaration is convenient to reus
 
 MiddleClass should avoid utility classes such as `.mt-4`, `.flex`, `.rounded`, or `.text-center`. Those classes expose individual declarations and encourage large class lists rather than readable semantic markup.
 
+Prefer intrinsic sizing and natural wrapping over viewport-based layout switches. The optional `.header-bar` standardizes common header arrangement without deciding which destinations a site exposes or when it must change its navigation presentation.
+
 Page-specific names such as `.homepage-box` or `.pricing-blue-column` belong in the site's own stylesheet, not the framework.
 
 ## Current Class Layers
@@ -112,6 +114,7 @@ The current public class API has four narrow roles. Additional roles should emer
 - `.cluster`
 - `.columns`
 - `.push-end`
+- `.header-bar`
 
 ### Typography
 
