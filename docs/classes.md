@@ -12,7 +12,7 @@ MiddleClass intentionally keeps its public class API small:
 - Typography: `.brand` and `.eyebrow`
 - Buttons and variants: `.button`, `.secondary`, and `.outline`
 - Content components: `.card`, `.notice`, `.success`, `.warning`, `.danger`, `.dropdown`, `.dropdown-start`, and `.dropup`
-- Supporting behavior: `.table-wrap`, `.muted`, and `.screen-reader-text`
+- Supporting behavior: `.table-wrap`, `.muted`, `.screen-reader-text`, `.nav-expanded`, and `.nav-compact`
 
 Semantic element defaults remain the foundation of the framework, and site-specific presentation should remain in the site's own stylesheet.
 
@@ -173,7 +173,7 @@ The bar is full width within `--mc-gutter` by default. Combine it with `.contain
 
 A direct `form[role="search"]` with a labeled search input and submit button can share available space and wrap when needed. Sites supply the search destination and logo dimensions.
 
-Use ordinary links, a native `.dropdown`, or a combination. The class does not switch between desktop and mobile navigation, hide links, or impose a breakpoint. Colors, sticky positioning and hero overlays remain site-specific.
+Use ordinary links, a native `.dropdown`, or a combination. The class itself does not switch navigation presentation or impose a breakpoint. For an opt-in responsive navigation switch, use `.nav-expanded` and `.nav-compact` on navigation list items. Colors, sticky positioning and hero overlays remain site-specific.
 
 ## Typography
 
@@ -376,6 +376,17 @@ The alignment and direction modifiers may be combined:
 ```
 
 ## Supporting Behavior
+
+### `.nav-expanded`
+
+Displays a direct list item of `nav > ul` at viewport widths of `72rem` and above and hides it below that threshold. Apply it to each item that should appear in the expanded navigation.
+
+### `.nav-compact`
+
+Hides a direct list item of `nav > ul` at viewport widths of `72rem` and above. Below that threshold it retains ordinary list-item behavior. Use it for the corresponding native dropdown.
+
+Use both classes together so all destinations remain accessible at every width. Unmarked items remain visible at all widths. See [Navigation](navigation.md#responsive-navigation) for complete markup and accessibility guidance.
+
 
 ### `.table-wrap`
 
