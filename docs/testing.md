@@ -11,6 +11,7 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 - Standard `header`–`main`–`footer` flow, including the footer on short pages
 - `.container`, `.reading-width`, `.viewport-fold`, `.stack`, `.cluster`, `.columns`, `.push-end`, and `.header-bar`
 - Full-width and constrained `.header-bar` layouts with text brands, image logos, visible navigation links, native dropdowns and optional search forms; resize continuously and check natural wrapping, DOM order, logical alignment and absence of page-wide overflow
+- Responsive navigation just below, at and above 72rem: verify matching destinations, only the intended presentation visible, unmarked links unchanged, keyboard focus and disclosure state when resizing, and natural wrapping at larger font sizes
 - Vertical rhythm between paragraphs, headings, lists, tables, and figures
 - Padded edges for cards, notices, blockquotes, fieldsets, and disclosures
 - Long URLs, code samples, narrow tables, and nested content without page-wide overflow
