@@ -32,6 +32,10 @@ Sites using MiddleClass should still provide:
 
 Classes such as `.success`, `.warning`, and `.danger` change presentation only. The surrounding content must communicate the actual meaning.
 
+## Responsive Headers
+
+The optional `.header-bar` layout uses intrinsic wrapping without changing document order or hiding destinations. Use meaningful landmark labels and labeled native search controls. Keep the header's height flexible so increased text size, longer labels and zoom can extend it without clipping. Check that keyboard focus follows the visual reading order.
+
 ## Details and Dropdowns
 
 Unclassed `details` elements remain block-style disclosures for expandable content. MiddleClass also supports `details.dropdown` when the same native disclosure behavior should present a direct `ul` as an overlaid link menu without shifting nearby layout.
@@ -49,6 +53,8 @@ The `summary` remains the native keyboard-operable trigger, and links inside the
 ```
 
 `.dropdown-start` changes only the panel's logical horizontal alignment, and `.dropup` changes only its opening direction. These presentation modifiers preserve the same native trigger and ordinary links and may be combined with `.dropdown`.
+
+Scrollable dropdown panels use a viewport-relative height cap, not automatic collision detection. Verify that every link remains reachable and its inset focus outline visible, including in short viewports, at zoom and with longer labels.
 
 Choose the alignment and direction deliberately for the component's position. The CSS does not detect available viewport space or switch direction automatically, so test keyboard focus, zoom, narrow viewports, and panel visibility in each placement.
 
