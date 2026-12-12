@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.2
+
+- scoped document-level header, main and footer widths, main growth and padding, and footer padding, border and muted text to direct children of `body`, including the narrow-viewport main padding rule
+- nested semantic headers and footers no longer receive page-level styling; selector specificity remains unchanged through `:where(body)`
+- sites using additional page wrappers may need local layout rules to restore previously inherited document-level defaults
+
 ## 0.7.1
 
 - removed the narrow-viewport button expansion rule from `.cluster` so buttons, button-style links and button-type inputs follow the same natural wrapping layout as other items
