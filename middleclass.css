@@ -1,5 +1,5 @@
 /*
- * MiddleClass 0.7.2
+ * MiddleClass 0.7.3
  * A lightweight, classless-first CSS framework for static websites.
  * Copyright (c) 2026 Jesse Nickles
  * Licensed under the MIT License.
@@ -377,10 +377,6 @@ abbr[title] {
 	cursor: help;
 }
 
-.stack > * {
-	margin-block: 0;
-}
-
 /* links and focus */
 
 a {
@@ -677,7 +673,7 @@ input[type="range"] {
 	accent-color: var(--mc-accent);
 }
 
-input[type="range"] {
+input:where([type="range"]) {
 	width: 100%;
 	margin-block-end: var(--mc-space-4);
 }
@@ -983,6 +979,10 @@ details.dropdown > summary + ul a:not(.button):is(:hover, :focus-visible) {
 
 details.dropdown > summary + ul a:focus-visible {
 	outline-offset: -3px;
+}
+
+.stack > * {
+	margin-block: 0;
 }
 
 .screen-reader-text {
