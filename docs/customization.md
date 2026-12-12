@@ -137,6 +137,17 @@ or:
 
 Interactive theme-switching behavior belongs to the site. MiddleClass only provides the CSS theme states.
 
+Explicit theme attributes can also be applied to nested regions. Each explicit light or dark theme sets its own text color as well as its color variables and native control color scheme, so ordinary text inherits the selected theme instead of the surrounding page's color.
+
+```html
+<section class="card" data-theme="dark">
+	<h2>Dark section</h2>
+	<p>Text inherits the dark theme's foreground color.</p>
+</section>
+```
+
+Theme attributes do not automatically paint a background. Use a component surface such as `.card` or provide an appropriate background in the site's own stylesheet. Apply theme attributes to containing regions rather than individual controls to preserve component-specific foreground colors. Check contrast against the actual background.
+
 Color overrides should account for the default light theme, automatic dark mode, and any explicit themes the site supports.
 
 ### Light Theme
