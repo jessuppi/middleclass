@@ -10,7 +10,7 @@ MiddleClass intentionally keeps its public class API small:
 
 - Layout: `.container`, `.reading-width`, `.viewport-fold`, `.stack`, `.cluster`, `.columns`, `.push-end`, and `.header-bar`
 - Typography: `.brand` and `.eyebrow`
-- Buttons and variants: `.button`, `.secondary`, and `.outline`
+- Buttons, variants and icon links: `.button`, `.secondary`, `.outline`, and `.icon-link`
 - Content components: `.card`, `.notice`, `.success`, `.warning`, `.danger`, `.dropdown`, `.dropdown-start`, and `.dropup`
 - Supporting behavior: `.table-wrap`, `.muted`, `.screen-reader-text`, `.nav-expanded`, and `.nav-compact`
 
@@ -241,6 +241,23 @@ It may be combined with `.secondary`:
 ```
 
 The combined treatment uses neutral text and border colors with a subtle neutral hover surface. Both variants are supported on native buttons, `.button` links, and button-type inputs.
+
+### `.icon-link`
+
+Provides a centered, comfortably sized target for an icon-only link without applying button styling. The minimum inline and block sizes are `2.75rem`, and direct `img` and `svg` children are sized to `1.25rem` square.
+
+```html
+<div class="cluster">
+	<a class="icon-link" href="/source/" aria-label="Source code">
+		<img src="source.svg" alt="">
+	</a>
+	<a class="icon-link" href="/documentation/" aria-label="Documentation">
+		<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">...</svg>
+	</a>
+</div>
+```
+
+Use a meaningful accessible name for each link. The class controls the target and icon dimensions, not the artwork, colors, or group arrangement. Use semantic navigation or `.cluster` for groups of links. Use native buttons for actions, and `.button` for links requiring button presentation. Icon artwork and theme-appropriate contrast remain the site's responsibility.
 
 ## Content Components
 
