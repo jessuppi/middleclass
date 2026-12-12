@@ -121,7 +121,7 @@ Here the paragraph keeps its normal bottom margin while `.cluster` controls the 
 
 Override the spacing for one cluster with `--mc-cluster-space`.
 
-On narrow screens, direct button-like children can grow to share available row width.
+Items retain their natural sizes and wrap as space becomes limited, without automatic button expansion at a viewport breakpoint. Sites that need buttons to grow or fill a row can opt into that behavior in their own stylesheet.
 
 ### `.columns`
 
