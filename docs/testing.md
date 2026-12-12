@@ -8,7 +8,8 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 
 ### Document and Layout
 
-- Standard `header`–`main`–`footer` flow, including the footer on short pages
+- Standard `header`–`main`–`footer` flow with direct body children, including the footer on short pages and main padding at narrow and wide viewports
+- Nested article headers and footers must not receive page-level width, padding, borders or muted text automatically; verify the document footer remains styled and later site styles can override the document defaults without increasing specificity
 - `.container`, `.reading-width`, `.viewport-fold`, `.stack`, `.cluster`, `.columns`, `.push-end`, and `.header-bar`
 - `.cluster` with buttons, button-style links, button-type inputs and ordinary content: check natural item sizing and wrapping at narrow and wide viewports, including around 40rem, without automatic button expansion
 - Full-width and constrained `.header-bar` layouts with text brands, image logos, visible navigation links, native dropdowns and optional search forms; resize continuously and check natural wrapping, DOM order, logical alignment and absence of page-wide overflow
