@@ -12,7 +12,7 @@ MiddleClass intentionally keeps its public class API small:
 - Typography: `.brand` and `.eyebrow`
 - Buttons, variants and icon links: `.button`, `.secondary`, `.outline`, and `.icon-link`
 - Content components: `.card`, `.notice`, `.success`, `.warning`, `.danger`, `.dropdown`, `.dropdown-start`, and `.dropup`
-- Supporting behavior: `.table-wrap`, `.muted`, `.screen-reader-text`, `.nav-expanded`, and `.nav-compact`
+- Supporting behavior: `.table-wrap`, `.muted`, `.screen-reader-text`, `.skip-link`, `.nav-expanded`, and `.nav-compact`
 
 Semantic element defaults remain the foundation of the framework, and site-specific presentation should remain in the site's own stylesheet.
 
@@ -441,6 +441,21 @@ Visually hides text while keeping it available to assistive technology.
 ```
 
 Use this class for concise accessible labels or supporting text that genuinely should not be visible. Prefer clear visible wording when it can solve the problem directly.
+
+### `.skip-link`
+
+Provides a native skip link that is visually hidden until focused. It remains keyboard-accessible, appears near the logical start of the viewport, and does not occupy space in the document layout. The standard framework focus indicator applies.
+
+```html
+<body>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
+	<header>...</header>
+	<main id="main-content" tabindex="-1">...</main>
+	<footer>...</footer>
+</body>
+```
+
+Place the link before the repetitive content it bypasses, normally as the first focusable element in the document. The fragment must match a unique target ID. The `tabindex="-1"` makes the main content programmatically focusable without adding it to the ordinary Tab sequence. Use descriptive link text and verify native navigation and subsequent keyboard focus in the supported browsers. See [Accessibility](accessibility.md#skip-links).
 
 ## Combining Classes
 
