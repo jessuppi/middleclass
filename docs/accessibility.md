@@ -13,7 +13,7 @@ MiddleClass currently provides:
 - native form controls and button behavior rather than custom replacements
 - minimum heights for text fields and button-like controls intended to support practical touch targets, and minimum inline and block sizes for `.icon-link` targets
 - layouts that can wrap and adapt on narrow screens
-- a `.screen-reader-text` class for visually hidden accessible text
+- a `.screen-reader-text` class for visually hidden accessible text and a `.skip-link` class for links that become visible on focus
 - no bundled JavaScript or animation; supported interactive behavior remains native HTML
 
 Framework changes should preserve native semantics, keyboard access, text resizing, browser font preferences, and assistive-technology access.
@@ -106,15 +106,26 @@ Before releasing a framework change or a site built with MiddleClass, check at l
 
 Automated tools can help identify problems, but they do not replace manual keyboard, zoom, and assistive-technology testing.
 
+## Skip Links
+
+Use `.skip-link` to provide a native link that lets keyboard users bypass repetitive content such as site navigation. Unlike `.screen-reader-text`, the skip link becomes visible whenever it receives focus. It remains outside normal document flow, and the framework's standard keyboard focus indicator applies.
+
+```html
+<body>
+	<a class="skip-link" href="#main-content">Skip to main content</a>
+	<header>...</header>
+	<main id="main-content" tabindex="-1">...</main>
+	<footer>...</footer>
+</body>
+```
+
+Place the link before the content it bypasses, normally as the first keyboard-focusable element. Match its fragment to a unique destination ID, and use `tabindex="-1"` on the main content target to support focus without adding another ordinary Tab stop. The link relies on native fragment navigation, not JavaScript.
+
+Verify that Tab reveals the link, Enter navigates to the destination and moves focus appropriately, subsequent keyboard navigation continues within or after the destination rather than returning to the skipped navigation, and the link hides when focus leaves it. Check visibility with long translated labels, increased text size, zoom, both writing directions, and any site-specific sticky headers or stacking contexts. Sites are responsible for ensuring the destination is not obscured and for preserving contrast after local overrides.
+
 ## Demo Site Accessibility
 
-The demo includes a keyboard-accessible "Skip to main content"
-link that becomes visible when focused and targets the main
-content landmark.
-
-Its styling is specific to the demo and is not part of the
-core CSS framework. Adopting websites should implement their
-own skip links where appropriate.
+The demo uses the core `.skip-link` class for its keyboard-accessible "Skip to main content" link, targeting the main content landmark.
 
 ## Scope
 
