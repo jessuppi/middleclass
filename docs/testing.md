@@ -22,6 +22,7 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 ### Interactive and Accessible States
 
 - Buttons and links in default, hover, focus, active, and disabled states as applicable
+- `.icon-link` with direct SVG and image children, standalone and grouped using `.cluster` or semantic navigation: verify centered `1.25rem` icons, minimum `2.75rem` inline and block target sizes, natural wrapping, keyboard focus, accessible names, and light/dark icon contrast; ordinary links and button icons must retain their existing behavior
 - Native form controls, labels, single-selects, and multiple-selects
 - `details` disclosures and `.dropdown`, `.dropdown-start`, and `.dropup` combinations
 - Keyboard tab order, visible `:focus-visible`, and closing native dropdowns
