@@ -29,6 +29,7 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 - Long dropdown lists in short landscape viewports, at zoom, and near viewport edges; check panel scrolling, link reachability, inset focus outlines, long labels and ordinary versus `.button` link styling
 - Confirm the demo's "Skip to main content" link is the first keyboard-focusable element, becomes visible on focus, transfers focus to the main content, and does not affect the normal page layout.
 - Light/dark themes, custom theme overrides, and forced-colors behavior where supported
+- Explicit light regions inside dark regions and dark regions inside light regions: verify ordinary paragraphs and unstyled descendants inherit the nearest explicit theme's `--mc-text`, headings and links retain their own theme colors, local color overrides remain possible, and theme attributes do not add a background; repeat with both system color preferences
 - Native single-select chevron contrast and dropdown icon inheritance in explicit light sections inside dark themes and explicit dark sections inside light themes, under both system color preferences; verify that root-level overrides and explicit theme-boundary overrides work, including the native single-select fallback in forced-colors mode
 
 ### Viewports and Browsers
