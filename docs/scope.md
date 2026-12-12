@@ -4,6 +4,10 @@ MiddleClass provides a clean, responsive CSS foundation for semantic static webs
 
 Development is guided by practical requirements shared across real-world static websites, particularly the maintainer's own adopting sites. Improvements should remain broadly useful to other developers without trying to accommodate every conceivable use case. Prefer modern native HTML and CSS solutions that reduce recurring site-specific styling without adding unnecessary framework complexity.
 
+MiddleClass favors modern browser capabilities while preserving the familiarity of conventional HTML and CSS. Responsive behavior should generally follow available space, content requirements, and intrinsic sizing rather than assumptions about device categories.
+
+The framework should remain approachable to developers accustomed to traditional stylesheet-based web development. Modern implementation techniques should reduce complexity rather than introduce unnecessary terminology, markup, or architectural requirements.
+
 The project is intended to:
 
 - make ordinary semantic HTML look intentional without requiring component classes
