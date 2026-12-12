@@ -11,7 +11,7 @@ MiddleClass currently provides:
 - visible keyboard focus through `:focus-visible`
 - light and dark defaults that aim to meet common WCAG AA contrast thresholds where MiddleClass controls both colors
 - native form controls and button behavior rather than custom replacements
-- minimum heights for text fields and button-like controls intended to support practical touch targets
+- minimum heights for text fields and button-like controls intended to support practical touch targets, and minimum inline and block sizes for `.icon-link` targets
 - layouts that can wrap and adapt on narrow screens
 - a `.screen-reader-text` class for visually hidden accessible text
 - no bundled JavaScript or animation; supported interactive behavior remains native HTML
@@ -61,6 +61,18 @@ Scrollable dropdown panels use a viewport-relative height cap, not automatic col
 Choose the alignment and direction deliberately for the component's position. The CSS does not detect available viewport space or switch direction automatically, so test keyboard focus, zoom, narrow viewports, and panel visibility in each placement.
 
 The CSS-only component does not add application-style menu roles or JavaScript behavior. While open, an invisible layer associated with the native `summary` covers the remaining viewport so a pointer click outside the panel closes the disclosure. Ordinary navigation links should not be given `menu` or `menuitem` roles.
+
+## Icon-Only Links
+
+Use `.icon-link` on an anchor to center an icon inside a target at least `2.75rem` wide and high (44 CSS pixels at the default 16px root size). The icon itself is `1.25rem` square. A larger target does not replace a meaningful accessible name or sufficient icon contrast.
+
+```html
+<a class="icon-link" href="/documentation/" aria-label="Documentation">
+	<img src="documentation.svg" alt="">
+</a>
+```
+
+Name the destination using `aria-label` or a `.screen-reader-text` child. Use empty alternative text for decorative images when the link already has an accessible name; hide decorative inline SVGs with `aria-hidden="true"` and `focusable="false"`. Use visible text when an icon alone would not clearly communicate the destination. Preserve the native link semantics, keyboard focus indicator, and adequate contrast in both color schemes. Use native buttons for actions rather than links.
 
 ## Visually Hidden Text
 
