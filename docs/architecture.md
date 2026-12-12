@@ -53,14 +53,16 @@ body {
 	flex-direction: column;
 }
 
-main {
+:where(body) > main {
 	flex: 1;
 }
 ```
 
 This keeps the footer at the bottom of the current dynamic viewport on short pages while allowing longer documents to grow and scroll normally. The `100vh` fallback supports older browsers; `100dvh` lets the document minimum adapt as mobile browser toolbars expand or retract. Short pages may resize as the viewport changes, whereas `.viewport-fold` deliberately uses `100svh` to keep the initial hero layout stable. The footer remains in ordinary document flow; it is not fixed to the viewport and does not cover page content.
 
-These defaults assume the common pattern where `header`, `main`, and `footer` are direct body children. Sites with specialized application shells or different document structures can override the body or main layout in a stylesheet loaded after `middleclass.css`.
+Document-level width, main growth and padding, and footer padding, border and muted text apply only to direct children of `body`. Nested semantic headers and footers, such as those inside an article, do not receive these page-level styles. The `:where(body)` selector scopes the rules without increasing their specificity, keeping site overrides straightforward.
+
+Sites with additional page wrappers or specialized application shells should define their own document layout in a stylesheet loaded after `middleclass.css`. Layout classes such as `.viewport-fold` remain available independently of the document-level defaults.
 
 ## Why Classes Still Exist
 
