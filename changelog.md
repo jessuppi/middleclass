@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.1
+
+- corrected text color inheritance at explicit light and dark theme boundaries so ordinary nested content inherits the selected theme's foreground color
+- retained independent background styling; theme attributes do not automatically paint a background
+
 ## 0.8.0
 
 - added the opt-in `.icon-link` class for icon-only links, with centered `1.25rem` image or SVG children and a minimum `2.75rem` inline and block interactive target
