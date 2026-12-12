@@ -6,6 +6,14 @@ Its architecture gives ordinary HTML useful defaults while reserving a small opt
 
 This document describes the current direction. Details may evolve, but changes should preserve the framework's simplicity, readability, and semantic foundation.
 
+## Design Philosophy
+
+MiddleClass occupies a middle ground between purely classless stylesheets, utility-first frameworks, and comprehensive component libraries. It combines semantic HTML defaults with a small, deliberate public class API.
+
+The goal is pragmatism, not architectural purity. MiddleClass should not reject genuinely useful features simply because they are somewhat opinionated, nor introduce abstractions merely because modern CSS makes them possible.
+
+Modern implementation techniques should simplify development while preserving the familiarity and readability of conventional HTML and CSS.
+
 ## Classless First
 
 Classless-first means a useful document should look intentional before component classes are added.
@@ -95,7 +103,7 @@ A new public class should normally satisfy all of these conditions:
 
 A class should not be added merely because one declaration is convenient to reuse.
 
-Prefer the smallest reusable abstraction that solves a demonstrated problem. Before introducing a component or layout class, consider whether semantic HTML, existing classes, or a smaller composable primitive can provide the same functionality.
+Prefer the smallest reusable abstraction that solves a demonstrated problem, without duplicating functionality already available through semantic HTML or existing framework classes. Before introducing a component or layout class, consider whether a smaller composable primitive can provide the same functionality.
 
 Public classes should describe recognizable purposes or behaviors rather than particular devices, page locations, industries, or site-specific design patterns. Avoid both overly specialized naming and excessive abstraction that makes ordinary HTML harder to understand.
 
