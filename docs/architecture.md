@@ -144,6 +144,7 @@ The current public class API has four narrow roles. Additional roles should emer
 - `.button`
 - `.secondary`
 - `.outline`
+- `.icon-link`
 - `.card`
 - `.notice`
 - `.success`
