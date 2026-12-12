@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.3
+
+- corrected `.stack` margin normalization so direct table wrappers and range inputs no longer add their default block margins to the stack gap
+- retained ordinary spacing outside stacks and the special visually hidden text styles; range input layout defaults are easier to override
+
 ## 0.7.2
 
 - scoped document-level header, main and footer widths, main growth and padding, and footer padding, border and muted text to direct children of `body`, including the narrow-viewport main padding rule
