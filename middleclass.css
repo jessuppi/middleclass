@@ -1,5 +1,5 @@
 /*
- * MiddleClass 0.7.0
+ * MiddleClass 0.7.1
  * A lightweight, classless-first CSS framework for static websites.
  * Copyright (c) 2026 Jesse Nickles
  * Licensed under the MIT License.
@@ -1013,14 +1013,6 @@ details.dropdown > summary + ul a:focus-visible {
 
 	nav > ul {
 		gap: var(--mc-space-3);
-	}
-
-	.cluster > button,
-	.cluster > .button,
-	.cluster > input[type="button"],
-	.cluster > input[type="reset"],
-	.cluster > input[type="submit"] {
-		flex: 1 1 12rem;
 	}
 }
 
