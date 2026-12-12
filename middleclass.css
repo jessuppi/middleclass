@@ -1,5 +1,5 @@
 /*
- * MiddleClass 0.7.1
+ * MiddleClass 0.7.2
  * A lightweight, classless-first CSS framework for static websites.
  * Copyright (c) 2026 Jesse Nickles
  * Licensed under the MIT License.
@@ -180,18 +180,18 @@ body {
 	overflow-wrap: break-word;
 }
 
-header,
-main,
-footer {
+:where(body) > header,
+:where(body) > main,
+:where(body) > footer {
 	width: 100%;
 }
 
-main {
+:where(body) > main {
 	flex: 1;
 	padding-block: var(--mc-space-7) var(--mc-space-6);
 }
 
-footer {
+:where(body) > footer {
 	padding-block: var(--mc-space-6);
 	border-top: var(--mc-border-width) solid var(--mc-border);
 	color: var(--mc-text-muted);
@@ -1007,7 +1007,7 @@ details.dropdown > summary + ul a:focus-visible {
 }
 
 @media (max-width: 40rem) {
-	main {
+	:where(body) > main {
 		padding-block: var(--mc-space-6);
 	}
 
