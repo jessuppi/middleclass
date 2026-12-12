@@ -39,7 +39,7 @@
 		      "image": "https://jessuppi.github.io/middleclass/assets/middleclass-social.png",
 		      "license": "https://github.com/jessuppi/middleclass/blob/master/license",
 		      "isAccessibleForFree": true,
-		      "version": "0.8.0",
+		      "version": "0.8.1",
 		      "author": {
 		        "@id": "https://github.com/jessuppi"
 		      },
@@ -159,7 +159,7 @@
 					<p class="cluster">
 						<a class="button" href="middleclass.css" download>
 							<span class="download-icon" aria-hidden="true"></span>
-							Download 0.8.0
+							Download 0.8.1
 						</a>
 						<a class="button secondary outline" href="https://github.com/jessuppi/middleclass">
 							<span class="github-icon" aria-hidden="true"></span>
@@ -504,6 +504,25 @@
 						<p>This article has its own header and footer. Neither should receive document-level layout styling.</p>
 						<footer>Article footer: no automatic page-footer border, padding, or muted text.</footer>
 					</article>
+
+					<section class="reading-width">
+						<h3>Nested color themes</h3>
+						<p>Explicit theme regions should inherit their own text color. Cards supply the backgrounds independently of the theme attributes.</p>
+						<div class="stack">
+							<div class="card" data-theme="dark">
+								<p>Dark theme: ordinary text and <a href="#documentation">a link</a>.</p>
+								<div class="card" data-theme="light">
+									<p>Nested light theme: ordinary text and <a href="#documentation">a link</a>.</p>
+								</div>
+							</div>
+							<div class="card" data-theme="light">
+								<p>Light theme: ordinary text and <a href="#documentation">a link</a>.</p>
+								<div class="card" data-theme="dark">
+									<p>Nested dark theme: ordinary text and <a href="#documentation">a link</a>.</p>
+								</div>
+							</div>
+						</div>
+					</section>
 
 					<section class="reading-width">
 						<h3>Stack spacing</h3>
