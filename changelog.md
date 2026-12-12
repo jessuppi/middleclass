@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.0
+
+- added the opt-in `.skip-link` class for native bypass links that remain visually hidden until focused, without occupying normal document space
+- reused existing theme colors, spacing, logical positioning and keyboard focus styling without adding JavaScript, variables or breakpoints
+
 ## 0.8.1
 
 - corrected text color inheritance at explicit light and dark theme boundaries so ordinary nested content inherits the selected theme's foreground color
