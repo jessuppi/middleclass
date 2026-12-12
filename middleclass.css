@@ -1,5 +1,5 @@
 /*
- * MiddleClass 0.8.0
+ * MiddleClass 0.8.1
  * A lightweight, classless-first CSS framework for static websites.
  * Copyright (c) 2026 Jesse Nickles
  * Licensed under the MIT License.
@@ -118,6 +118,11 @@
 [data-theme="dark"] {
 	--mc-chevron-down: var(--mc-chevron-down-font-awesome);
 	--mc-dropdown-chevron: var(--mc-chevron-down);
+}
+
+[data-theme="light"],
+[data-theme="dark"] {
+	color: var(--mc-text);
 }
 
 /* reset */
