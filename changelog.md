@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.1
+
+- removed the narrow-viewport button expansion rule from `.cluster` so buttons, button-style links and button-type inputs follow the same natural wrapping layout as other items
+- sites relying on automatic button expansion at `40rem` and below can restore that behavior in their own stylesheet
+
 ## 0.7.0
 
 - added the opt-in `.nav-expanded` and `.nav-compact` navigation classes to switch between visible links and a compact native dropdown at a shared `72rem` viewport breakpoint
