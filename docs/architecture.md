@@ -95,6 +95,12 @@ A new public class should normally satisfy all of these conditions:
 
 A class should not be added merely because one declaration is convenient to reuse.
 
+Prefer the smallest reusable abstraction that solves a demonstrated problem. Before introducing a component or layout class, consider whether semantic HTML, existing classes, or a smaller composable primitive can provide the same functionality.
+
+Public classes should describe recognizable purposes or behaviors rather than particular devices, page locations, industries, or site-specific design patterns. Avoid both overly specialized naming and excessive abstraction that makes ordinary HTML harder to understand.
+
+General-purpose layout classes should remain independent of the content they arrange wherever practical. Avoid implicit behavior based on particular child element types unless that behavior is fundamental to the class's documented purpose.
+
 MiddleClass should avoid utility classes such as `.mt-4`, `.flex`, `.rounded`, or `.text-center`. Those classes expose individual declarations and encourage large class lists rather than readable semantic markup.
 
 Prefer intrinsic sizing and natural wrapping over viewport-based layout switches. The optional `.header-bar` standardizes common header arrangement without deciding which destinations a site exposes. The opt-in `.nav-expanded` and `.nav-compact` classes provide a shared navigation presentation switch at `72rem` without changing intrinsic layout or unmarked navigation items.
@@ -270,6 +276,10 @@ Before adding an element style, class, variable, or component, ask:
 6. Is the long-term API cost justified by its usefulness?
 
 Recurring layout and presentation needs across adopting websites should inform framework improvements when a small, broadly useful default or public class can replace duplicated site-specific CSS. Prefer existing design tokens, intrinsic sizing and native browser behavior before adding new configuration options or breakpoint rules. Keep isolated requirements local rather than generalizing them into the framework.
+
+Repeated requirements across adopting websites are valuable evidence of missing framework functionality, but duplication alone does not justify a new public class. Distinguish broadly useful structural, accessibility, and interaction patterns from recurring personal design preferences.
+
+Established conventions in other CSS frameworks may inform design decisions, but MiddleClass should not adopt features merely because other frameworks provide them.
 
 When the answer is uncertain, leaving the feature out is usually safer. Sites can add local CSS more easily than the framework can remove an unnecessary public API later.
 
