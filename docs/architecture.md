@@ -159,6 +159,7 @@ The current public class API has four narrow roles. Additional roles should emer
 - `.table-wrap`
 - `.muted`
 - `.screen-reader-text`
+- `.skip-link`
 - `.nav-expanded`
 - `.nav-compact`
 
