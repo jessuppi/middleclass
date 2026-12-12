@@ -39,7 +39,7 @@
 		      "image": "https://jessuppi.github.io/middleclass/assets/middleclass-social.png",
 		      "license": "https://github.com/jessuppi/middleclass/blob/master/license",
 		      "isAccessibleForFree": true,
-		      "version": "0.7.2",
+		      "version": "0.7.3",
 		      "author": {
 		        "@id": "https://github.com/jessuppi"
 		      },
@@ -159,7 +159,7 @@
 					<p class="cluster">
 						<a class="button" href="middleclass.css" download>
 							<span class="download-icon" aria-hidden="true"></span>
-							Download 0.7.2
+							Download 0.7.3
 						</a>
 						<a class="button secondary outline" href="https://github.com/jessuppi/middleclass">
 							<span class="github-icon" aria-hidden="true"></span>
@@ -491,6 +491,33 @@
 						<p>This article has its own header and footer. Neither should receive document-level layout styling.</p>
 						<footer>Article footer: no automatic page-footer border, padding, or muted text.</footer>
 					</article>
+
+					<section class="reading-width">
+						<h3>Stack spacing</h3>
+						<div class="stack">
+							<p>Every direct child in this stack should be separated by the same gap, without additional block margins.</p>
+							<div class="table-wrap">
+								<table>
+									<caption>Stack spacing test table</caption>
+									<thead>
+										<tr>
+											<th scope="col">Element</th>
+											<th scope="col">Spacing owner</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td>Table wrapper</td>
+											<td>Stack gap</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+							<label for="stack-range">Range input spacing test</label>
+							<input id="stack-range" type="range" min="1" max="5" value="3">
+							<p>The range input should not add extra space before this paragraph.</p>
+						</div>
+					</section>
 
 					<section class="reading-width">
 						<h3>Document flow</h3>
