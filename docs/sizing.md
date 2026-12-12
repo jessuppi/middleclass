@@ -126,6 +126,10 @@ Do not add units to zero unless a particular CSS function or syntax requires the
 
 ## Responsive and Layout Units
 
+Prefer content-driven sizing, natural wrapping, logical properties, and relative units where they improve adaptability, accessibility, or localization.
+
+Relative units and responsive techniques are practical tools, not mandatory conventions. Fixed values remain appropriate where they provide clearer and more predictable behavior.
+
 Use percentages and viewport-relative units when a dimension should respond to its container or the viewport.
 
 MiddleClass combines relative units with CSS math functions when values need limits:
@@ -186,6 +190,8 @@ For a header-plus-hero layout intended to occupy the initial visible screen with
 The fold uses a minimum height rather than a fixed height so tall content can extend it. Its last direct child receives the extra space, while preceding children such as navigation keep their natural height. This is separate from the default `body` minimum of `100dvh`: the document follows the changing viewport for footer placement, while the fold remains stable for predictable hero sizing.
 
 ## Breakpoints
+
+Viewport breakpoints remain appropriate when a meaningful change in presentation cannot be achieved through intrinsic layout alone. Breakpoints should describe layout requirements rather than presumed device types.
 
 Prefer intrinsic sizing, wrapping and flexible layouts before introducing a breakpoint. The `.header-bar` layout has no viewport threshold; its contents wrap as available space changes. The opt-in `.nav-expanded` and `.nav-compact` classes switch navigation presentation at `72rem` (1152px at the usual 16px initial font size). Use this shared threshold for expanded and compact navigation rather than introducing a different breakpoint on each site. Introduce a site-specific exception only when intrinsic layout and the shared threshold cannot accommodate a particular design.
 
