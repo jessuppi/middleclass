@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0
+
+- added the opt-in `.icon-link` class for icon-only links, with centered `1.25rem` image or SVG children and a minimum `2.75rem` inline and block interactive target
+- retained existing link colors, native semantics, focus styling and independent group layout without adding an icon library or breakpoint
+
 ## 0.7.3
 
 - corrected `.stack` margin normalization so direct table wrappers and range inputs no longer add their default block margins to the stack gap
