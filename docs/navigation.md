@@ -84,7 +84,7 @@ This provides:
 
 Unclassed `<details>` elements are ordinary in-flow disclosures. For an overlaid navigation panel, MiddleClass already supports `<details class="dropdown">` with a direct `<summary>` followed by a direct `<ul>` of links. Its CSS positions the panel without shifting surrounding content and allows pointer clicks outside the open panel to dismiss it without JavaScript.
 
-Long panels scroll within a bounded viewport-relative height. Links are vertically centered, have a minimum height of `2.75rem`, and retain visible inset keyboard focus. The height cap is not a measurement of the available space around the trigger; check panel reachability in short viewports and at zoom.
+Long panels scroll within a bounded viewport-relative height. Links are vertically centered and have a minimum height of `2.75rem`. Ordinary links use inset keyboard focus outlines; button-style links retain the standard external focus outline. The height cap is not a measurement of the available space around the trigger; check panel reachability in short viewports and at zoom.
 
 The `.dropdown-start` and `.dropup` modifiers adjust panel alignment and opening direction; they do not automatically detect viewport space. See [Classes](classes.md) for supported markup and [Accessibility](accessibility.md) for keyboard and navigation guidance.
 
