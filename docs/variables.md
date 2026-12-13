@@ -167,7 +167,7 @@ MiddleClass continues to own chevron sizing, alignment, direction, dropdown rota
 | `--mc-surface-strong` | `#e8edf2` | `#25313d` | Stronger secondary surface |
 | `--mc-text` | `#18212b` | `#edf2f7` | Main text color |
 | `--mc-text-muted` | `#5d6875` | `#aab5c0` | Secondary text color |
-| `--mc-border` | `#7b8a99` | `#607080` | Standard border color |
+| `--mc-border` | `#7b8a99` | `#788899` | Standard border color |
 | `--mc-accent` | `#175cd3` | `#78a9ff` | Primary interactive accent |
 | `--mc-accent-hover` | `#114aa9` | `#a6c5ff` | Hover-state accent |
 | `--mc-accent-text` | `#ffffff` | `#101820` | Text shown on the accent color |
