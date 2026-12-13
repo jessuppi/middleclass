@@ -56,7 +56,7 @@ The `summary` remains the native keyboard-operable trigger, and links inside the
 
 `.dropdown-start` changes only the panel's logical horizontal alignment, and `.dropup` changes only its opening direction. These presentation modifiers preserve the same native trigger and ordinary links and may be combined with `.dropdown`.
 
-Scrollable dropdown panels use a viewport-relative height cap, not automatic collision detection. Verify that every link remains reachable and its inset focus outline visible, including in short viewports, at zoom and with longer labels.
+Scrollable dropdown panels use a viewport-relative height cap, not automatic collision detection. Ordinary links use inset focus outlines, while button-style links retain the standard external focus outline. Verify that every link remains reachable and its focus outline visible, including in short viewports, at zoom and with longer labels.
 
 Choose the alignment and direction deliberately for the component's position. The CSS does not detect available viewport space or switch direction automatically, so test keyboard focus, zoom, narrow viewports, and panel visibility in each placement.
 
