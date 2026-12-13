@@ -3,6 +3,7 @@
 ## 0.9.1
 
 - improved dark-theme border contrast against stronger secondary surfaces
+- preserved external keyboard focus outlines for button-style links inside dropdowns
 
 ## 0.9.0
 
