@@ -1015,7 +1015,7 @@ details.dropdown > summary + ul a:not(.button):is(:hover, :focus-visible) {
 	color: var(--mc-accent-hover);
 }
 
-details.dropdown > summary + ul a:focus-visible {
+details.dropdown > summary + ul a:not(.button):focus-visible {
 	outline-offset: -3px;
 }
 
