@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.1
+
+- improved dark-theme border contrast against stronger secondary surfaces
+
 ## 0.9.0
 
 - added the opt-in `.skip-link` class for native bypass links that remain visually hidden until focused, without occupying normal document space
