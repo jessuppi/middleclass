@@ -2,7 +2,8 @@
 
 ## 0.9.2
 
-- restored visible dropdown chevrons in forced colors for both collapsed and expanded triggers
+- restored visible dropdown and dropup chevrons in forced colors using the system `ButtonText` color
+- limited forced-color overrides to the chevron itself, preserving native text and focus styling along with existing open and closed arrow directions
 
 ## 0.9.1
 
