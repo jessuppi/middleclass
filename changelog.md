@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.3
+
+- added the opt-in `.center-vertical` layout utility for vertical centering without changing horizontal alignment, height, or padding
+- updated the demo hero to use the utility while retaining its existing vertical padding and button icon styles
+- documented the utility's use with `.viewport-fold` and its independent spacing requirements
+
 ## 0.9.2
 
 - restored visible dropdown and dropup chevrons in forced colors using the system `ButtonText` color
