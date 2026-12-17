@@ -107,7 +107,7 @@ Before releasing a framework change or a site built with MiddleClass, check at l
 4. A narrow viewport around 320px wide.
 5. Form labels, disabled states, and validation messaging.
 6. A brief screen-reader check for important page structure and controls.
-7. In light and dark forced-color palettes, tab to a dropdown and toggle it with Enter or Space. Check that focus remains visible, the chevron points down when closed and up when open, and single-select controls retain their native arrow.
+7. In light and dark forced-color palettes, tab to dropdown and dropup triggers and toggle them with Enter or Space. Confirm that keyboard focus and chevrons remain visible. Standard dropdown chevrons point down when closed and up when open. `.dropup` chevrons point up when closed and down when open. Verify that single-select controls retain their native arrow.
 
 Automated tools can help identify problems, but they do not replace manual keyboard, zoom, and assistive-technology testing.
 
