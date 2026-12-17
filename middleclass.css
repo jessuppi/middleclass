@@ -1,5 +1,5 @@
 /*
- * MiddleClass 0.9.2
+ * MiddleClass 0.9.3
  * A lightweight, classless-first CSS framework for static websites.
  * Copyright (c) 2026 Jesse Nickles
  * Licensed under the MIT License.
@@ -227,6 +227,12 @@ body {
 
 .viewport-fold > :last-child {
 	flex-grow: 1;
+}
+
+.center-vertical {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
 }
 
 .stack {
