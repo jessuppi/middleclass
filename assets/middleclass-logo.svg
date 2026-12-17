@@ -1,23 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 45 245 90" role="img" aria-labelledby="title desc">
-  <title id="title">MiddleClass logo</title>
-  <desc id="desc">Blue class dot followed by an MC monogram.</desc>
-
-  <!-- .MC mark -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 45 245 90">
+  <title>MiddleClass</title>
+  <!-- Class dot -->
   <circle cx="48" cy="111" r="15" fill="#2563EB"/>
-
   <!-- M -->
-  <path
-    d="M82 126Q78 126 78 122V52Q78 48 82 48H94Q96 48 98 50L124 80.5L150 50Q152 48 154 48H166Q170 48 170 52V122Q170 126 166 126H156Q152 126 152 122V78L128 106Q126.2 108 124 108Q121.8 108 120 106L96 78V122Q96 126 92 126Z"
-    fill="#0F172A"
-  />
-
+  <path d="M 82,126 Q 78,126 78,122 V 52 Q 78,48 82,48 H 94 Q 96,48 98,50 L 124,80.5 L 150,50 Q 152,48 154,48 H 166 Q 170,48 170,52 V 122 Q 170,126 166,126 H 156 Q 152,126 152,122 V 78 L 128,106 Q 126.2,108 124,108 Q 121.8,108 120,106 L 96,78 V 122 Q 96,126 92,126 Z" fill="#0F172A"/>
   <!-- C -->
-  <path
-    d="M242 64C233 58 222 57 209 57C185 57 168 70 168 87C168 104 185 117 209 117C222 117 233 114 242 108"
-    fill="none"
-    stroke="#0F172A"
-    stroke-width="18"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
+  <path d="M 242,64 C 233,58 222,57 209,57 C 185,57 168,70 168,87 C 168,104 185,117 209,117 C 222,117 233,114 242,108" fill="none" stroke="#0F172A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
