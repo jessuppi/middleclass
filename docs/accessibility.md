@@ -62,6 +62,10 @@ Choose the alignment and direction deliberately for the component's position. Th
 
 The CSS-only component does not add application-style menu roles or JavaScript behavior. While open, an invisible layer associated with the native `summary` covers the remaining viewport so a pointer click outside the panel closes the disclosure. Ordinary navigation links should not be given `menu` or `menuitem` roles.
 
+## Forced Colors
+
+In forced colors, single-select controls use the browser's native arrow. Dropdown triggers keep their masked chevron and use the system `ButtonText` color. Only the chevron pseudo-element opts out of automatic color adjustment so the label and focus outline continue to follow the user's color settings.
+
 ## Icon-Only Links
 
 Use `.icon-link` on an anchor to center an icon inside a target at least `2.75rem` wide and high (44 CSS pixels at the default 16px root size). The icon itself is `1.25rem` square. A larger target does not replace a meaningful accessible name or sufficient icon contrast.
@@ -103,6 +107,7 @@ Before releasing a framework change or a site built with MiddleClass, check at l
 4. A narrow viewport around 320px wide.
 5. Form labels, disabled states, and validation messaging.
 6. A brief screen-reader check for important page structure and controls.
+7. In light and dark forced-color palettes, tab to a dropdown and toggle it with Enter or Space. Check that focus remains visible, the chevron points down when closed and up when open, and single-select controls retain their native arrow.
 
 Automated tools can help identify problems, but they do not replace manual keyboard, zoom, and assistive-technology testing.
 
