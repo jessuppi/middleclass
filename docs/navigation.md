@@ -2,6 +2,8 @@
 
 MiddleClass keeps interactive behavior lightweight. For navigation that needs expandable sections, prefer native HTML disclosure elements before adding JavaScript.
 
+A full-height introductory header can combine [`.viewport-fold`](classes.md#viewport-fold) with [`.center-vertical`](classes.md#center-vertical) on its final direct child. This keeps navigation at its natural height while vertically centering the hero within the remaining space; horizontal alignment and padding remain independent.
+
 ## Responsive Header Layout
 
 Use the optional [`.header-bar`](classes.md#header-bar) class for a brand, primary navigation and optional search form. The default layout is full width within standard gutters; combine it with `.container` for a constrained header.
