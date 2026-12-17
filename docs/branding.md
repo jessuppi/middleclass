@@ -61,15 +61,15 @@ Keep these fixed colors for the standard logo and icon unless a deliberate alter
 
 ## SVG Canvas
 
-The primary logo asset currently uses:
+The primary logo asset uses a normalized zero-origin canvas:
 
 ```svg
-viewBox="20 45 245 90"
+viewBox="0 0 221.9 81.9"
 ```
 
-This is the existing canvas, not a measured claim of equal visible-artwork padding. Before changing it, measure the actual visible bounds of the dot and letterforms, including the C stroke extents and curve extrema. For a future canvas normalization, prefer a zero-origin viewBox with consistent minimal padding measured from those visible bounds, while retaining the approved relative positioning and proportions. Apply any required overall translation to the complete mark; do not independently move or stretch its elements.
+A shared `translate(-31.05 -46.05)` group positions the original circle and letter paths within that canvas. The canvas normalization targeted approximately 1.95 units of padding (2.5% of the nominal 78-unit monogram height) on each edge. This is a construction target, not a verified statement of exact visible padding: actual bounds must account for the C's 18-unit stroke, rounded terminals and curve extrema. The original circle and path coordinates, colors, stroke settings and relative element positions remain unchanged.
 
-The `.MC` mark is a single monogram, not an emblem beside a separate wordmark. Emblem-to-wordmark height and gap ratios therefore do not apply. Record the actual canvas, visible bounds, spacing and padding when a normalization is approved rather than assuming another logo's ratios.
+The `.MC` mark is a single monogram, not an emblem beside a separate wordmark. Emblem-to-wordmark height and gap ratios therefore do not apply. Preserve its intentional internal asymmetry. For future canvas refinements, measure the complete rendered monogram and adjust the shared canvas or translation without independently stretching or repositioning its components.
 
 When embedding the logo, size the SVG through its rendered width or height rather than editing its internal coordinates.
 
