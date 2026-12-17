@@ -17,9 +17,13 @@ The GitHub Pages demo (`index.html`) separately uses two Font Awesome Free 7.3.1
 - [`assets/icons/download.svg`](../assets/icons/download.svg) for the Download button
 - [`assets/icons/github.svg`](../assets/icons/github.svg) for the GitHub repository button
 
-These icons are referenced through CSS masks in the demo and are **not part of `middleclass.css`**. Both original SVG files contain embedded Font Awesome attribution, copyright, and license comments. Their accompanying button text provides the accessible name, while the decorative icons are hidden from assistive technology.
+The demo uses both icons as CSS masks with `currentColor` so they inherit the button text color. They are **not part of `middleclass.css`**. The button text provides the accessible name, while the decorative icons are hidden from assistive technology.
 
-Font Awesome says its Free files normally include sufficient attribution in their embedded comments. Attribution is still required; a separate visible credit or extra notices file is not generally needed merely because the unmodified SVGs are used in the demo. The GitHub brand icon should only represent GitHub and does not imply endorsement.
+Preserve the original Font Awesome path data and minified SVG formatting. Both icons use a square `viewBox="64 64 512 512"` in place of the upstream `0 0 640 640` to reduce whitespace without clipping the artwork. Check the artwork bounds before changing a viewBox. The [brand artwork formatting and favicon padding rules](branding.md) do not apply to these third-party icons.
+
+Keep an embedded comment in each SVG identifying the Font Awesome Free version, Fonticons copyright, CC BY 4.0 license and license URL. Retain the wording `Modified SVG presentation` to acknowledge the viewBox change.
+
+The GitHub brand icon should only represent GitHub and does not imply endorsement.
 
 ## Maintenance
 
