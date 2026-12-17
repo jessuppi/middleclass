@@ -10,7 +10,7 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 
 - Standard `header`–`main`–`footer` flow with direct body children, including the footer on short pages and main padding at narrow and wide viewports
 - Nested article headers and footers must not receive page-level width, padding, borders or muted text automatically; verify the document footer remains styled and later site styles can override the document defaults without increasing specificity
-- `.container`, `.reading-width`, `.viewport-fold`, `.stack`, `.cluster`, `.columns`, `.push-end`, and `.header-bar`
+- `.container`, `.reading-width`, `.viewport-fold`, `.center-vertical`, `.stack`, `.cluster`, `.columns`, `.push-end`, and `.header-bar`
 - `.stack` with direct table wrappers, range inputs, headings, paragraphs and notices: verify that the stack gap alone controls block spacing, ordinary table wrappers and range inputs outside stacks retain their default margins, and visually hidden text retains its accessibility styles
 - `.cluster` with buttons, button-style links, button-type inputs and ordinary content: check natural item sizing and wrapping at narrow and wide viewports, including around 40rem, without automatic button expansion
 - Full-width and constrained `.header-bar` layouts with text brands, image logos, visible navigation links, native dropdowns and optional search forms; resize continuously and check natural wrapping, DOM order, logical alignment and absence of page-wide overflow
@@ -37,6 +37,7 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 - A narrow viewport around 320px, common phone widths, and desktop widths
 - A short standard document on mobile with browser toolbars expanded and retracted: confirm the footer reaches the bottom of the current viewport in both settled states, without unnecessary scrolling or a gap below the footer. Short pages may resize as toolbars change. Test a longer document and landscape orientation to confirm natural scrolling without clipping.
 - `.viewport-fold` on mobile with browser toolbars expanding and collapsing during scrolling: confirm the fold stays stable, preceding header content keeps its natural height, the last direct child fills remaining space, and tall content can extend the fold without clipping
+- `.center-vertical` on a growing viewport-fold region and in containers with available height: confirm vertical centering preserves horizontal alignment, and content remains accessible without clipping on short screens, at 200% zoom, and when content exceeds the available height
 - Browser zoom at 200% and increased default text size
 - Current stable Chrome, Edge, Firefox, and Safari as practical
 - Right-to-left layout when the change affects logical directions
