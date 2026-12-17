@@ -54,6 +54,7 @@ Layout classes control internal arrangement and remain externally marginless by 
 - `.cluster` controls wrapping horizontal space among related items
 - `.columns` controls the row and column gaps among its grid items
 - `.container` and `.reading-width` control width rather than vertical spacing
+- `.center-vertical` centers children vertically within available height without adding padding or external margins; provide sufficient block padding separately where needed
 - `.push-end` controls inline alignment rather than vertical spacing
 - `.header-bar` uses `--mc-space-3` gaps between header items and navigation links, with `--mc-space-4` block padding; it does not add an outside block margin
 
