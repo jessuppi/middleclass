@@ -85,18 +85,31 @@ The canonical favicon asset is:
 
 [`assets/middleclass-icon.svg`](../assets/middleclass-icon.svg)
 
-Its geometry is:
+### Favicon artwork bounds
 
-- square `128 × 128` viewBox
-- circle centered at `64,64`
-- circle radius `48`
-- circle diameter `96`
-- `16` units of padding on every side
-- `12.5%` padding per side
-- transparent background
-- brand blue `#2563EB`
+Center the blue circle mathematically on a transparent square canvas. The circle spans 87.5% of the canvas, leaving 6.25% padding on each side.
 
-The favicon should remain a pure SVG circle with no letters, wordmark, gradients, shadows, raster data, fonts, scripts, or external dependencies.
+| Property | Value |
+| --- | --- |
+| SVG viewBox | `0 0 512 512` |
+| Center | `256,256` |
+| Radius | 224 units |
+| Diameter | 448 units |
+| Padding on each edge | 32 units |
+| Fill | `#2563EB` |
+
+This sizing follows the [IBM Carbon icon contribution guidelines](https://v10.carbondesignsystem.com/contributing/contribute-icons/). At 16px the dot measures 14px across with 1px of padding on each side. At 32px it measures 28px with 2px of padding. These proportions are a project design choice.
+
+If a platform requires a maskable application icon, prepare a separate export. Keep essential artwork inside the [W3C maskable icon safe zone](https://www.w3.org/TR/appmanifest/#icon-masks), a centered circle with a radius of 40% of the shorter canvas dimension. Keep the browser favicon at the dimensions above.
+
+### Favicon SVG source
+
+- Use UTF-8, the standard SVG namespace and the square viewBox above. Omit fixed root width and height attributes.
+- Use `<title>MiddleClass</title>`. Omit redundant root roles, ARIA attributes and unused IDs. When embedding the icon with `<img>`, provide meaningful alt text or use `alt=""` for decorative use.
+- Keep the artwork to one native SVG circle. Omit letters, wordmarks, gradients, shadows, raster data, fonts, scripts, animation, editor metadata and external dependencies.
+- Use two-space indentation, geometry attributes before fill, uppercase hexadecimal colors and a single trailing newline.
+
+### HTML integration
 
 Preferred HTML:
 
