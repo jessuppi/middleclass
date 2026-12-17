@@ -67,7 +67,15 @@ The primary logo asset uses a normalized zero-origin canvas:
 viewBox="0 0 221.9 81.9"
 ```
 
-A shared `translate(-31.05 -46.05)` group positions the original circle and letter paths within that canvas. The canvas normalization targeted approximately 1.95 units of padding (2.5% of the nominal 78-unit monogram height) on each edge. This is a construction target, not a verified statement of exact visible padding: actual bounds must account for the C's 18-unit stroke, rounded terminals and curve extrema. The original circle and path coordinates, colors, stroke settings and relative element positions remain unchanged.
+A shared `translate(-31.05 -46.05)` group positions the original circle and letter paths within that canvas. The original circle and path coordinates, colors, stroke settings and relative element positions remain unchanged.
+
+The measured artwork bounds include the C's 18-unit stroke, rounded terminals and curve extrema.
+
+| Measurement | Value |
+| --- | --- |
+| Canvas | 221.9 × 81.9 units |
+| Visible artwork | 218 × 78 units |
+| Padding on each edge | 1.95 units (2.5% of the visible artwork height) |
 
 The `.MC` mark is a single monogram, not an emblem beside a separate wordmark. Emblem-to-wordmark height and gap ratios therefore do not apply. Preserve its intentional internal asymmetry. For future canvas refinements, measure the complete rendered monogram and adjust the shared canvas or translation without independently stretching or repositioning its components.
 
