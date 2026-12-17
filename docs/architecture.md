@@ -128,6 +128,7 @@ The current public class API has four narrow roles. Additional roles should emer
 - `.container`
 - `.reading-width`
 - `.viewport-fold`
+- `.center-vertical`
 - `.stack`
 - `.cluster`
 - `.columns`
