@@ -102,12 +102,7 @@ This sizing follows the [IBM Carbon icon contribution guidelines](https://v10.ca
 
 If a platform requires a maskable application icon, prepare a separate export. Keep essential artwork inside the [W3C maskable icon safe zone](https://www.w3.org/TR/appmanifest/#icon-masks), a centered circle with a radius of 40% of the shorter canvas dimension. Keep the browser favicon at the dimensions above.
 
-### Favicon SVG source
-
-- Use UTF-8, the standard SVG namespace and the square viewBox above. Omit fixed root width and height attributes.
-- Use `<title>MiddleClass</title>`. Omit redundant root roles, ARIA attributes and unused IDs. When embedding the icon with `<img>`, provide meaningful alt text or use `alt=""` for decorative use.
-- Keep the artwork to one native SVG circle. Omit letters, wordmarks, gradients, shadows, raster data, fonts, scripts, animation, editor metadata and external dependencies.
-- Use two-space indentation, geometry attributes before fill, uppercase hexadecimal colors and a single trailing newline.
+Keep the favicon artwork to one native SVG circle. Omit letters, wordmarks, gradients and shadows.
 
 ### HTML integration
 
@@ -118,6 +113,19 @@ Preferred HTML:
 ```
 
 Keep the dot perfectly centered. If additional favicon formats are ever required for a specific platform, derive them from this SVG while keeping `middleclass-icon.svg` as the canonical source.
+
+## SVG Source Requirements
+
+These requirements apply to both the horizontal logo and the standalone favicon.
+
+- Use readable UTF-8 SVG with the standard namespace, a valid viewBox and a concise `<title>MiddleClass</title>`.
+- Omit fixed root width and height attributes.
+- Omit redundant root role and ARIA attributes, descriptions and unused IDs in external SVG brand assets. When embedding either asset with `<img>`, provide meaningful alt text or use `alt=""` for decorative use.
+- Use native vector paths and shapes. Preserve approved geometry, coordinate precision, stroke widths, line caps and joins.
+- Keep artwork static and self-contained, without scripts, event handlers, animation, embedded raster images, external resources, runtime font dependencies, unnecessary filters or editor metadata.
+- Use two-space indentation, uppercase absolute path commands, comma-separated coordinate pairs, single spaces between commands and coordinate pairs, uppercase hexadecimal colors and a single trailing newline.
+- Order attributes by geometry, fill and stroke.
+- Apply square canvas and artwork padding requirements exclusively to the standalone favicon.
 
 ## Graphics Direction
 
