@@ -8,7 +8,7 @@ This file is the canonical reference for every supported public class. Class nam
 
 MiddleClass intentionally keeps its public class API small:
 
-- Layout: `.container`, `.reading-width`, `.viewport-fold`, `.stack`, `.cluster`, `.columns`, `.push-end`, and `.header-bar`
+- Layout: `.container`, `.reading-width`, `.viewport-fold`, `.center-vertical`, `.stack`, `.cluster`, `.columns`, `.push-end`, and `.header-bar`
 - Typography: `.brand` and `.eyebrow`
 - Buttons, variants and icon links: `.button`, `.secondary`, `.outline`, and `.icon-link`
 - Content components: `.card`, `.notice`, `.success`, `.warning`, `.danger`, `.dropdown`, `.dropdown-start`, and `.dropup`
@@ -65,7 +65,7 @@ Creates a vertical layout with a minimum height equal to the small viewport, so 
 <main>...</main>
 ```
 
-The navigation keeps its natural height, and the final direct child fills the remaining space. `min-height: 100svh` is used with a `100vh` fallback; content can make the fold taller than one viewport. The class does not center or style the hero, and it does not change the default page-wide `body` layout. Keep the expanding region last and as a direct child, with any project-specific alignment and presentation in the site's stylesheet.
+The navigation keeps its natural height, and the final direct child fills the remaining space. `min-height: 100svh` is used with a `100vh` fallback; content can make the fold taller than one viewport. The class does not center or style the hero by itself, and it does not change the default page-wide `body` layout. Keep the expanding region last and as a direct child; combine it with `.center-vertical` for optional vertical centering, and provide padding separately.
 
 Use this stable layout when a full initial screen is more important than expanding as the browser's interface hides during scrolling. Unlike `100dvh`, `100svh` does not respond to those browser toolbar changes.
 
@@ -75,6 +75,24 @@ When integrating a viewport fold into a site:
 - Allow the fold to extend beyond one screen when content wraps or grows on short screens, at increased text sizes, or under browser zoom. Avoid fixed or maximum heights that clip content or introduce unnecessary internal scrolling.
 - Set hero alignment, padding, and other presentation in the site's own stylesheet.
 - A sticky header nested inside the fold is constrained by its containing block and may stop sticking when the fold scrolls out of view. If navigation must remain sticky throughout the document, design the surrounding page layout accordingly.
+
+### `.center-vertical`
+
+Centers a container's children vertically within its available height using a column flex layout. Horizontal alignment is unchanged. The class does not set a height, padding, or external margins, so it is useful on a growing region inside `.viewport-fold` or on any container with available height.
+
+```html
+<header class="viewport-fold">
+	<nav aria-label="Primary navigation">...</nav>
+	<section class="center-vertical">
+		<div class="container">
+			<h1>Welcome</h1>
+			<p>Homepage introduction.</p>
+		</div>
+	</section>
+</header>
+```
+
+Allow adequate vertical padding when needed, especially for short screens and zoomed text. The class does not center horizontally; combine it with a width utility such as `.container` on a child to control horizontal positioning.
 
 ### `.stack`
 
