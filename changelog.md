@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.2
+
+- restored visible dropdown chevrons in forced colors for both collapsed and expanded triggers
+
 ## 0.9.1
 
 - improved dark-theme border contrast against stronger secondary surfaces
