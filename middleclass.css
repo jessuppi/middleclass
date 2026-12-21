@@ -1,5 +1,5 @@
 /*
- * MiddleClass 0.9.3
+ * MiddleClass 0.9.4
  * A lightweight, classless-first CSS framework for static websites.
  * Copyright (c) 2026 Jesse Nickles
  * Licensed under the MIT License.
@@ -666,9 +666,9 @@ label {
 	font-weight: 600;
 }
 
-:where(input:not([type="button"]):not([type="checkbox"]):not([type="color"]):not([type="radio"]):not([type="range"]):not([type="reset"]):not([type="submit"])),
+:where(input:not([type="button"]):not([type="checkbox"]):not([type="color"]):not([type="radio"]):not([type="range"]):not([type="reset"]):not([type="submit"]),
 select,
-textarea {
+textarea) {
 	width: 100%;
 	min-height: 2.75rem;
 	margin-block-end: var(--mc-space-4);
