@@ -24,6 +24,7 @@ For any change to `middleclass.css`, first review the affected selectors, variab
 - Buttons and links in default, hover, focus, active, and disabled states as applicable
 - `.icon-link` with direct SVG and image children, standalone and grouped using `.cluster` or semantic navigation: verify centered `1.25rem` icons, minimum `2.75rem` inline and block target sizes, natural wrapping, keyboard focus, accessible names, and light/dark icon contrast; ordinary links and button icons must retain their existing behavior
 - Native form controls, labels, single-selects, and multiple-selects
+- Shared text input, select and textarea defaults: verify unchanged default borders, spacing, sizing and behavior, then load a later site rule such as `:where(input[type="text"], select, textarea) { border-color: #999; border-radius: 0.5rem; }` and confirm all three receive the overrides without `!important`; check that single-select chevrons, textarea resizing, disabled controls and button-type inputs remain unaffected by the shared selector change
 - `details` disclosures and `.dropdown`, `.dropdown-start`, and `.dropup` combinations
 - Keyboard tab order, visible `:focus-visible`, and closing native dropdowns
 - Long dropdown lists in short landscape viewports, at zoom, and near viewport edges; check panel scrolling, link reachability, inset focus outlines on ordinary links, external focus outlines on `.button` links, long labels and ordinary versus `.button` link styling
