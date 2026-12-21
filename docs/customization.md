@@ -231,6 +231,8 @@ Use site-specific classes for presentation that belongs to one project. Do not r
 
 MiddleClass keeps selector specificity low so a later site stylesheet can normally override it without `!important`. See [Classes](classes.md) for the supported public class API.
 
+The shared field defaults for text-like inputs, selects and textareas use zero specificity through `:where()`. Later site rules can override shared properties such as border color and radius consistently, even using `:where()` themselves. Specialized rules for single-select chevrons, textarea sizing, button types and interaction states retain their own specificity.
+
 ## Chevron
 
 Native single-select controls and dropdown triggers share the bundled Font Awesome down-chevron by default. Replace the shared image globally with `--mc-chevron-down`:
