@@ -34,7 +34,9 @@ The maximum width is controlled by `--mc-content-width`, and the side gutters ar
 
 ### `.reading-width`
 
-Limits long-form content to a comfortable reading width without centering it automatically.
+Limits long-form content to a comfortable maximum width controlled by `--mc-reading-width`, without imposing horizontal alignment or additional gutters.
+
+For a reading-width section within an existing container:
 
 ```html
 <article class="reading-width">
@@ -42,13 +44,25 @@ Limits long-form content to a comfortable reading width without centering it aut
 </article>
 ```
 
-The maximum width is controlled by `--mc-reading-width`. The class uses a max-width constraint, so it can be combined with `.container` without overriding the container's responsive gutters:
+For a centered reading-width page with responsive side gutters:
 
 ```html
 <article class="container reading-width">
 	...
 </article>
 ```
+
+For a centered page using the standard content width:
+
+```html
+<article class="container">
+	...
+</article>
+```
+
+Prefer applying both classes to the same element when creating a narrow page layout, rather than nesting containers and introducing additional gutters.
+
+The separation of width constraints and horizontal alignment is intentional. This allows reading-width content to remain aligned with surrounding headings, grids, and other elements without requiring site-specific overrides.
 
 ### `.viewport-fold`
 
