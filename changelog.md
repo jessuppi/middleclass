@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.4
+
+- normalized shared input, select and textarea defaults to zero selector specificity so later low-specificity site styles can override them consistently without changing default values or native control behavior
+
 ## 0.9.3
 
 - added the opt-in `.center-vertical` layout utility for vertical centering without changing horizontal alignment, height, or padding
