@@ -1037,9 +1037,13 @@ details.dropdown > summary + ul a:not(.button):focus-visible {
 	outline-offset: -3px;
 }
 
+@supports selector(:popover-open) {
+	[popover]:not(:popover-open) {
+		display: none;
+	}
+}
+
 :where([popover]):popover-open {
-	inset: 0;
-	inline-size: fit-content;
 	max-inline-size: min(32rem, calc(100% - 2 * max(var(--mc-gutter), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px))));
 	max-block-size: calc(100vh - 2 * max(var(--mc-gutter), env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px)));
 	max-block-size: calc(100dvh - 2 * max(var(--mc-gutter), env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px)));
