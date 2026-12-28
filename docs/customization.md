@@ -263,6 +263,19 @@ select {
 
 MiddleClass continues to control sizing, alignment, direction, dropdown rotation, and the native single-select presentation. Multiple selects and listbox-style selects keep their browser-native presentation.
 
+## Floating Components
+
+The floating button and floating panel use the existing `--mc-gutter` for their default viewport offsets. Change the panel's default `24rem` inline size or its logical corner offsets in a later site stylesheet when a particular layout requires it:
+
+```css
+.floating-panel {
+	inline-size: 28rem;
+	inset-inline-end: max(var(--mc-space-5), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+}
+```
+
+Keep the framework's responsive maximum dimensions and internal scrolling in place unless the site's design also provides equivalent constraints. Use logical offsets and account for safe areas, other fixed controls, and keyboard focus. Do not override the closed popover's display state or use a fixed height that clips content.
+
 ## What Belongs in Site CSS
 
 Use the site's own stylesheet for decisions such as:
