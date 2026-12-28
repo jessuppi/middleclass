@@ -70,7 +70,7 @@ The first child has no top margin, and the last child's bottom margin is removed
 
 Child padding is not removed or changed. Padding that belongs to a child remains part of that child's own design.
 
-This policy applies to contained surfaces such as cards, notices, blockquotes, fieldsets, and disclosures. Explicit edge normalization prevents a heading's top margin from adding to a component's top padding when that heading is the first child. A notice's own external bottom margin is separate from this internal edge normalization.
+This policy applies to contained surfaces such as cards, notices, blockquotes, fieldsets, disclosures, and open native popovers. Explicit edge normalization prevents a heading's top margin from adding to a component's top padding when that heading is the first child. A notice's own external bottom margin is separate from this internal edge normalization.
 
 ## Contextual Top Margins
 
