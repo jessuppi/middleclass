@@ -26,6 +26,7 @@ MiddleClass styles ordinary elements such as:
 - tables
 - forms and native buttons
 - details and summary elements
+- native popover surfaces
 
 The framework should not require a special class merely to make a standard semantic element usable.
 
@@ -146,6 +147,7 @@ The current public class API has four narrow roles. Additional roles should emer
 - `.secondary`
 - `.outline`
 - `.icon-link`
+- `.floating-button`
 - `.card`
 - `.notice`
 - `.success`
@@ -154,6 +156,7 @@ The current public class API has four narrow roles. Additional roles should emer
 - `.dropdown`
 - `.dropdown-start`
 - `.dropup`
+- `.floating-panel`
 
 ### Supporting Behavior
 
