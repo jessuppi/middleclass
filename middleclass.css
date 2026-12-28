@@ -1,5 +1,5 @@
 /*
- * MiddleClass 0.9.4
+ * MiddleClass 0.10.0
  * A lightweight, classless-first CSS framework for static websites.
  * Copyright (c) 2026 Jesse Nickles
  * Licensed under the MIT License.
@@ -829,6 +829,18 @@ button:disabled {
 	opacity: 0.55;
 }
 
+.floating-button {
+	position: fixed;
+	inset-block-end: max(var(--mc-gutter), env(safe-area-inset-bottom, 0px));
+	inset-inline-end: max(var(--mc-gutter), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+	z-index: 90;
+	min-inline-size: 2.75rem;
+	max-inline-size: calc(100% - 2 * max(var(--mc-gutter), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)));
+	border-radius: 999rem;
+	overflow-wrap: anywhere;
+	box-shadow: 0 var(--mc-space-2) var(--mc-space-5) rgb(0 0 0 / 0.18);
+}
+
 /* components */
 
 .card {
@@ -1023,6 +1035,41 @@ details.dropdown > summary + ul a:not(.button):is(:hover, :focus-visible) {
 
 details.dropdown > summary + ul a:not(.button):focus-visible {
 	outline-offset: -3px;
+}
+
+:where([popover]):popover-open {
+	inset: 0;
+	inline-size: fit-content;
+	max-inline-size: min(32rem, calc(100% - 2 * max(var(--mc-gutter), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px))));
+	max-block-size: calc(100vh - 2 * max(var(--mc-gutter), env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px)));
+	max-block-size: calc(100dvh - 2 * max(var(--mc-gutter), env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px)));
+	overflow: auto;
+	overflow-wrap: anywhere;
+	scroll-padding-block: var(--mc-space-5);
+	margin: auto;
+	padding: var(--mc-space-5);
+	border: var(--mc-border-width) solid var(--mc-border);
+	border-radius: var(--mc-radius);
+	background: var(--mc-background);
+	color: var(--mc-text);
+	box-shadow: 0 var(--mc-space-2) var(--mc-space-5) rgb(0 0 0 / 0.18);
+}
+
+:where([popover]:popover-open) > :first-child {
+	margin-block-start: 0;
+}
+
+:where([popover]:popover-open) > :last-child {
+	margin-block-end: 0;
+}
+
+.floating-panel:where([popover]:popover-open) {
+	position: fixed;
+	inset: auto;
+	inset-block-end: max(var(--mc-gutter), env(safe-area-inset-bottom, 0px));
+	inset-inline-end: max(var(--mc-gutter), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+	inline-size: 24rem;
+	margin: 0;
 }
 
 .stack > * {
