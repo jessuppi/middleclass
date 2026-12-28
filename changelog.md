@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.10.0
+
+- added classless native popover styling with theme-aware surfaces, viewport-constrained dimensions, internal scrolling and native visibility and dismissal behavior
+- added the opt-in `.floating-button` class for fixed corner buttons and `.floating-panel` for native popovers placed in the same logical viewport corner, with safe-area-aware gutters
+- reused existing design tokens and button variants without JavaScript, new public variables or breakpoints; existing native popovers may need local overrides if their sites already provide custom positioning or surfaces
+
 ## 0.9.4
 
 - normalized shared input, select and textarea defaults to zero selector specificity so later low-specificity site styles can override them consistently without changing default values or native control behavior
