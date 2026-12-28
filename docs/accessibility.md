@@ -68,7 +68,9 @@ Use a native button for popover actions and a button-style link for ordinary nav
 
 Connect native popover controls using matching `popovertarget` and `id` attributes. For a dialog-like panel use `role="dialog"` with `aria-labelledby` or an accessible label, and provide an explicit close button using `popovertargetaction="hide"`. A native auto popover supports dismissal with Escape and outside clicks, but remains nonmodal; do not use `aria-modal="true"` or assume that it traps focus. Use a native modal dialog instead when the rest of the page must be inert.
 
-Check focus order on opening and closing, reachability and focus visibility inside scrollable panels, and long or translated labels. The site is responsible for retaining unfinished form input, submission feedback, and providing another way to access essential content if the popover interaction is unavailable. Do not use fixed placement to force interaction or automatically cover content.
+For dialog-like popovers, particularly when a floating panel covers its launcher, use native `autofocus` on an appropriate element inside the panel. A panel heading with `tabindex="-1" autofocus` provides an initial focus target without automatically opening a mobile text keyboard or adding a tab stop to ordinary navigation. A visible close button can also be an appropriate initial target for a short panel. Use only one autofocus target per popover.
+
+Check that focus is visible on opening, traverses the panel in both directions, and returns appropriately on dismissal. Because native popovers are nonmodal, keyboard focus can move outside the panel; verify that obscured controls can be revealed without advancing focus, for example by closing the auto popover with Escape. Check reachability and focus visibility inside scrollable panels, and long or translated labels. The site is responsible for retaining unfinished form input, submission feedback, and providing another way to access essential content if the popover interaction is unavailable. Do not use fixed placement to force interaction or automatically cover content.
 
 ## Forced Colors
 
