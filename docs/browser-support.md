@@ -19,6 +19,8 @@ The stylesheet also uses modern CSS, including custom properties, Grid, flexbox,
 
 Select controls normally use the shared decorative chevron while retaining native selection behavior. Multiple selects and listbox-style selects keep their native treatment, and forced-colors mode includes a fallback for single-select appearance.
 
+Native popovers use `popover`, `popovertarget` and `:popover-open` in modern browsers. MiddleClass styles open popovers without replacing their native visibility, dismissal or top-layer behavior. The optional `.floating-panel` class positions only an open native popover; it is not a JavaScript or legacy-browser polyfill. Keep essential destinations and contact forms available through ordinary links or another non-popover route. Sites supporting older browsers can use `@supports selector(:popover-open)` to enable enhanced triggers while retaining fallback content.
+
 ## Browser and Accessibility Checks
 
 Before releasing significant styling changes, check current stable Chrome, Edge, Firefox, and Safari as practical, and use the [Testing](testing.md) checklist for manual regression coverage. Include:
