@@ -10,8 +10,8 @@ MiddleClass intentionally keeps its public class API small:
 
 - Layout: `.container`, `.reading-width`, `.viewport-fold`, `.center-vertical`, `.stack`, `.cluster`, `.columns`, `.push-end`, and `.header-bar`
 - Typography: `.brand` and `.eyebrow`
-- Buttons, variants and icon links: `.button`, `.secondary`, `.outline`, and `.icon-link`
-- Content components: `.card`, `.notice`, `.success`, `.warning`, `.danger`, `.dropdown`, `.dropdown-start`, and `.dropup`
+- Buttons, variants and icon links: `.button`, `.secondary`, `.outline`, `.icon-link`, and `.floating-button`
+- Content components: `.card`, `.notice`, `.success`, `.warning`, `.danger`, `.dropdown`, `.dropdown-start`, `.dropup`, and `.floating-panel`
 - Supporting behavior: `.table-wrap`, `.muted`, `.screen-reader-text`, `.skip-link`, `.nav-expanded`, and `.nav-compact`
 
 Semantic element defaults remain the foundation of the framework, and site-specific presentation should remain in the site's own stylesheet.
@@ -291,6 +291,16 @@ Provides a centered, comfortably sized target for an icon-only link without appl
 
 Use a meaningful accessible name for each link. The class controls the target and icon dimensions, not the artwork, colors, or group arrangement. Use semantic navigation or `.cluster` for groups of links. Use native buttons for actions, and `.button` for links requiring button presentation. Icon artwork and theme-appropriate contrast remain the site's responsibility.
 
+### `.floating-button`
+
+Positions a native button or button-style link at the logical bottom inline-end corner of the viewport, using responsive gutters that account for mobile safe areas. It adds a pill shape, a shadow and a minimum inline target of `2.75rem`, retaining ordinary button colors, height, focus, icons and the optional `.secondary` and `.outline` variants.
+
+```html
+<a class="button floating-button" href="/contact/">Contact us</a>
+```
+
+Use a native button for an action and a `.button` link for navigation. Place the control outside transformed or clipped ancestors, preferably near the document end, and ensure that it does not obscure important page content or other fixed controls. The class provides placement, not interaction or a chat widget.
+
 ## Content Components
 
 ### `.card`
@@ -423,6 +433,33 @@ The alignment and direction modifiers may be combined:
 	</ul>
 </details>
 ```
+
+### Native popovers
+
+The native `popover` attribute provides a browser-controlled overlay without a required class. Open popovers receive a centered surface, theme colors, padding, a border, rounded corners and a shadow. They size to content up to `32rem`, remain within the viewport with safe-area-aware gutters, and scroll internally when content is taller than the available height.
+
+Use `popover="auto"` for light dismissal and `popovertarget` on a native button. Provide an explicit close button and a meaningful accessible name for a dialog-like panel. The HTML attribute does not imply a dialog role by itself.
+
+Keep display-setting classes such as `.stack` and `.columns` on descendants, not the popover element itself, so they do not override the browser's closed state.
+
+### `.floating-panel`
+
+Places an open native popover at the logical bottom inline-end viewport corner instead of the center. The default inline size is `24rem`, constrained by the same responsive maximum dimensions as other popovers. It can be opened by any compatible native popover trigger, including `.floating-button`, and occupies the launcher's corner while open.
+
+```html
+<button type="button" class="floating-button" popovertarget="contact">
+	Contact us
+</button>
+<div id="contact" class="floating-panel" popover="auto"
+     role="dialog" aria-labelledby="contact-title">
+	<h2 id="contact-title">Contact us</h2>
+	<p>How can we help?</p>
+	<button type="button" class="secondary"
+	        popovertarget="contact" popovertargetaction="hide">Close</button>
+</div>
+```
+
+This class provides positioning only and requires the native popover attribute. It does not trap keyboard focus, implement modal behavior, submit forms, or manage overlapping floating widgets. Keep essential content accessible through ordinary site navigation as a fallback. See [Accessibility](accessibility.md#floating-buttons-and-popovers) and [Browser Support](browser-support.md).
 
 ## Supporting Behavior
 
