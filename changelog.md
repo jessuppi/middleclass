@@ -2,7 +2,7 @@
 
 ## 0.10.0
 
-- added classless native popover styling with theme-aware surfaces, viewport-constrained dimensions, internal scrolling and native visibility and dismissal behavior
+- added classless native popover styling with theme-aware surfaces, viewport-constrained dimensions, internal scrolling, native default positioning and dismissal behavior; closed popovers remain hidden when combined with display-setting layout classes
 - added the opt-in `.floating-button` class for fixed corner buttons and `.floating-panel` for native popovers placed in the same logical viewport corner, with safe-area-aware gutters
 - reused existing design tokens and button variants without JavaScript, new public variables or breakpoints; existing native popovers may need local overrides if their sites already provide custom positioning or surfaces
 
