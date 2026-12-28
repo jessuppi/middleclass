@@ -62,6 +62,14 @@ Choose the alignment and direction deliberately for the component's position. Th
 
 The CSS-only component does not add application-style menu roles or JavaScript behavior. While open, an invisible layer associated with the native `summary` covers the remaining viewport so a pointer click outside the panel closes the disclosure. Ordinary navigation links should not be given `menu` or `menuitem` roles.
 
+## Floating Buttons and Popovers
+
+Use a native button for popover actions and a button-style link for ordinary navigation. Floating controls retain standard focus outlines and minimum touch target dimensions. Give them clear visible labels or accessible names and ensure their fixed placement does not cover other focused controls, links, or important text. Test this at narrow widths and with enlarged text.
+
+Connect native popover controls using matching `popovertarget` and `id` attributes. For a dialog-like panel use `role="dialog"` with `aria-labelledby` or an accessible label, and provide an explicit close button using `popovertargetaction="hide"`. A native auto popover supports dismissal with Escape and outside clicks, but remains nonmodal; do not use `aria-modal="true"` or assume that it traps focus. Use a native modal dialog instead when the rest of the page must be inert.
+
+Check focus order on opening and closing, reachability and focus visibility inside scrollable panels, and long or translated labels. The site is responsible for retaining unfinished form input, submission feedback, and providing another way to access essential content if the popover interaction is unavailable. Do not use fixed placement to force interaction or automatically cover content.
+
 ## Forced Colors
 
 In forced colors, single-select controls use the browser's native arrow. Dropdown triggers keep their masked chevron and use the system `ButtonText` color. Only the chevron pseudo-element opts out of automatic color adjustment so the label and focus outline continue to follow the user's color settings.
