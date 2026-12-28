@@ -53,6 +53,14 @@ See [Navigation](navigation.md#responsive-navigation) and [Sizing and units](siz
 
 See [Classes](classes.md), [Customization](customization.md), and [Browser Support](browser-support.md).
 
+## Popover or Floating Control Looks Wrong
+
+- Use a unique `id` on the native `popover` element and match it with the invoking button's `popovertarget` attribute. Use `popover="auto"` for Escape and outside-click dismissal.
+- In supported browsers, MiddleClass keeps closed popovers hidden even when its layout classes are applied. If a closed panel is visible, check browser support and later site CSS for display overrides.
+- Use `.floating-panel` only on a native popover. A `.floating-button` should be outside transformed or clipped ancestors. Coordinate the position of any other fixed controls in site CSS.
+- If the panel covers the launcher, move initial focus to visible panel content with native `autofocus`, and provide an explicit close button. Verify keyboard focus remains visible and the dismissed panel returns focus appropriately.
+- Mobile virtual keyboards may reduce or cover the visual viewport without resizing the CSS dynamic viewport. Test actual devices, keep the panel internally scrollable, and avoid automatically focusing a text field when the panel first opens unless that is intentional. Provide an ordinary contact or form page as an alternative when needed.
+
 ## Accessibility or Browser Differences
 
 Use semantic elements and explicit form labels; CSS cannot repair missing HTML meaning. Test keyboard focus, text resizing, zoom, and narrow screens following [Accessibility](accessibility.md) and [Testing](testing.md). MiddleClass targets current stable modern browsers, not Internet Explorer or compatibility modes. An older browser may ignore a modern visual enhancement while retaining usable content.
