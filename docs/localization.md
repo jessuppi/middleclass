@@ -6,6 +6,8 @@ MiddleClass provides CSS styling, not a translation or localization system. Site
 
 Set the appropriate HTML language and direction for each page or section, such as `<html lang="ar" dir="rtl">`. MiddleClass uses logical alignment in some layouts, including `.push-end` and `.dropdown-start`, and adjusts single-select chevron placement for right-to-left text.
 
+The `.floating-button` and `.floating-panel` classes use the logical inline-end corner, so they move from the bottom right in LTR to the bottom left in RTL. Their responsive gutters account for the physical left, right and bottom safe areas. Test translated button labels and panel content for wrapping and focus visibility.
+
 These features help with RTL layouts but do not amount to comprehensive testing or guaranteed compatibility for every script and writing direction.
 
 ## Site Responsibilities
