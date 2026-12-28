@@ -39,7 +39,7 @@
 		      "image": "https://jessuppi.github.io/middleclass/assets/middleclass-social.png",
 		      "license": "https://github.com/jessuppi/middleclass/blob/master/license",
 		      "isAccessibleForFree": true,
-		      "version": "0.9.4",
+		      "version": "0.10.0",
 		      "author": {
 		        "@id": "https://github.com/jessuppi"
 		      },
@@ -89,6 +89,12 @@
 			mask: url("assets/icons/download.svg") center / contain no-repeat;
 		}
 
+		@supports not selector(:popover-open) {
+			[popovertarget] {
+				display: none;
+			}
+		}
+
 	</style>
 </head>
 <body>
@@ -135,7 +141,7 @@
 					<p class="cluster">
 						<a class="button" href="middleclass.css" download>
 							<span class="download-icon" aria-hidden="true"></span>
-							Download 0.9.4
+							Download 0.10.0
 						</a>
 						<a class="button secondary outline" href="https://github.com/jessuppi/middleclass">
 							<span class="github-icon" aria-hidden="true"></span>
@@ -368,6 +374,26 @@
 	--mc-chevron-down: var(--mc-chevron-down-font-awesome);
 	--mc-dropdown-chevron: var(--mc-chevron-down);
 }</code></pre>
+				</div>
+
+				<h3>Native popovers and floating components</h3>
+				<p>Native popovers have a centered, scrollable surface by default. The optional <code>.floating-button</code> and <code>.floating-panel</code> classes place controls and panels in the logical bottom corner of the viewport. Open either example, press Escape or click outside to close it, and check the behavior at narrow widths.</p>
+				<p class="cluster">
+					<button type="button" popovertarget="demo-popover">Open popover</button>
+					<button type="button" class="secondary" popovertarget="demo-floating-panel">Open floating panel</button>
+				</p>
+				<div id="demo-popover" popover="auto" role="dialog" aria-labelledby="demo-popover-title">
+					<h3 id="demo-popover-title">Native popover</h3>
+					<p>This panel uses ordinary HTML with no component class or JavaScript. It can contain links, controls, or other content.</p>
+					<button type="button" class="secondary" popovertarget="demo-popover" popovertargetaction="hide">Close</button>
+				</div>
+				<button type="button" class="floating-button" popovertarget="demo-floating-panel">Floating panel</button>
+				<div id="demo-floating-panel" class="floating-panel" popover="auto" role="dialog" aria-labelledby="demo-floating-title">
+					<h3 id="demo-floating-title">Floating panel</h3>
+					<p>This example stays in the viewport corner. The example field is not submitted anywhere.</p>
+					<label for="demo-floating-message">Example message</label>
+					<textarea id="demo-floating-message" rows="3" placeholder="Try typing a message"></textarea>
+					<button type="button" class="secondary" popovertarget="demo-floating-panel" popovertargetaction="hide">Close</button>
 				</div>
 			</section>
 
