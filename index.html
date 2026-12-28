@@ -89,12 +89,6 @@
 			mask: url("assets/icons/download.svg") center / contain no-repeat;
 		}
 
-		@supports not selector(:popover-open) {
-			[popovertarget] {
-				display: none;
-			}
-		}
-
 	</style>
 </head>
 <body>
@@ -383,13 +377,13 @@
 					<button type="button" class="secondary" popovertarget="demo-floating-panel">Open floating panel</button>
 				</p>
 				<div id="demo-popover" popover="auto" role="dialog" aria-labelledby="demo-popover-title">
-					<h3 id="demo-popover-title">Native popover</h3>
+					<h3 id="demo-popover-title" tabindex="-1" autofocus>Native popover</h3>
 					<p>This panel uses ordinary HTML with no component class or JavaScript. It can contain links, controls, or other content.</p>
 					<button type="button" class="secondary" popovertarget="demo-popover" popovertargetaction="hide">Close</button>
 				</div>
 				<button type="button" class="floating-button" popovertarget="demo-floating-panel">Floating panel</button>
 				<div id="demo-floating-panel" class="floating-panel" popover="auto" role="dialog" aria-labelledby="demo-floating-title">
-					<h3 id="demo-floating-title">Floating panel</h3>
+					<h3 id="demo-floating-title" tabindex="-1" autofocus>Floating panel</h3>
 					<p>This example stays in the viewport corner. The example field is not submitted anywhere.</p>
 					<label for="demo-floating-message">Example message</label>
 					<textarea id="demo-floating-message" rows="3" placeholder="Try typing a message"></textarea>
