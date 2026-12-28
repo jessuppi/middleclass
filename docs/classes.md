@@ -299,7 +299,7 @@ Positions a native button or button-style link at the logical bottom inline-end 
 <a class="button floating-button" href="/contact/">Contact us</a>
 ```
 
-Use a native button for an action and a `.button` link for navigation. Place the control outside transformed or clipped ancestors, preferably near the document end, and ensure that it does not obscure important page content or other fixed controls. The class provides placement, not interaction or a chat widget.
+Use a native button for an action and a `.button` link for navigation. Place the control outside transformed or clipped ancestors, preferably near the document end, and ensure that it does not obscure important page content or other fixed controls. Prefer a solid button when it floats over unpredictable page backgrounds; transparent outline variants require sufficient contrast against the underlying content. The class provides placement, not interaction or a chat widget.
 
 ## Content Components
 
@@ -436,11 +436,11 @@ The alignment and direction modifiers may be combined:
 
 ### Native popovers
 
-The native `popover` attribute provides a browser-controlled overlay without a required class. Open popovers receive a centered surface, theme colors, padding, a border, rounded corners and a shadow. They size to content up to `32rem`, remain within the viewport with safe-area-aware gutters, and scroll internally when content is taller than the available height.
+The native `popover` attribute provides a browser-controlled overlay without a required class. Open popovers retain the browser's default positioning (normally centered) and receive theme colors, padding, a border, rounded corners and a shadow. They size to content up to `32rem`, remain within the viewport with safe-area-aware gutters, and scroll internally when content is taller than the available height.
 
-Use `popover="auto"` for light dismissal and `popovertarget` on a native button. Provide an explicit close button and a meaningful accessible name for a dialog-like panel. The HTML attribute does not imply a dialog role by itself.
+Use `popover="auto"` for light dismissal and `popovertarget` on a native button. Provide an explicit close button and a meaningful accessible name for a dialog-like panel. The HTML attribute does not imply a dialog role by itself. For a dialog-like panel that can cover its trigger, use native `autofocus` on a meaningful element inside the panel so focus moves to visible content on opening.
 
-Keep display-setting classes such as `.stack` and `.columns` on descendants, not the popover element itself, so they do not override the browser's closed state.
+In browsers supporting native popovers, the closed state remains hidden even when display-setting classes such as `.stack` and `.columns` are applied to the popover. Open popovers can use these layouts or contain them normally. Custom display overrides must preserve the closed state.
 
 ### `.floating-panel`
 
@@ -452,7 +452,7 @@ Places an open native popover at the logical bottom inline-end viewport corner i
 </button>
 <div id="contact" class="floating-panel" popover="auto"
      role="dialog" aria-labelledby="contact-title">
-	<h2 id="contact-title">Contact us</h2>
+	<h2 id="contact-title" tabindex="-1" autofocus>Contact us</h2>
 	<p>How can we help?</p>
 	<button type="button" class="secondary"
 	        popovertarget="contact" popovertargetaction="hide">Close</button>
